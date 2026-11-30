@@ -44,6 +44,8 @@ h1,h2,em{
 
 
 h1,h2{
+	margin: 0;
+	padding:0;
 	font-size: var(--space-md);
 	text-transform: lowercase;
 	/* width: fit-content; */
@@ -55,7 +57,6 @@ h1,h2{
 	color:var(--color-main);
 	color: var(--color-main);
 	font-weight: bold;
-
 }
 
 em{
