@@ -34,7 +34,7 @@ h1,h2,em{
 	font-size: var(--space-md);
 	text-transform: lowercase;
 	/* width: fit-content; */
-	padding-block: var(--space-lg);
+	/* padding-block: var(--space-lg); */
 	font-family: "Archivo";
 	text-transform: lowercase;
 	letter-spacing: -0.01rem;
@@ -47,7 +47,7 @@ h1,h2{
 	font-size: var(--space-md);
 	text-transform: lowercase;
 	/* width: fit-content; */
-	padding-block-end: var(--space-lg);
+	/* padding-block-end: var(--space-lg); */
 	font-family: "Archivo";
 	text-transform: lowercase;
 	letter-spacing: -0.01rem;
@@ -63,6 +63,13 @@ color: var(--color-main);
 font-weight: bold;
 }
 
+hgroup :is(h1, h2)::before,
+hgroup :is(h1, h2)::after {
+	font-weight: 400;
+	color: rgb(0 0 0 / 0.1);
+}
+
+
 .author::before{
 	content: "ronald mcdonald ollie dos and don’ts:";
 }
@@ -71,7 +78,7 @@ font-weight: bold;
 	content: " what mascots can teach us about branding";
 }
 
-hgroup h1::before{
+h1::before{
 	content: " twenty seventeen by other means ronald mcdonald ollie dos and don’ts:";
 }
 
