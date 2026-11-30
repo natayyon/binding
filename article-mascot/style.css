@@ -63,6 +63,26 @@ color: var(--color-main);
 font-weight: bold;
 }
 
+.author::before{
+	content: "ronald mcdonald ollie dos and don’ts:";
+}
+
+.date::before{
+	content: " what mascots can teach us about branding";
+}
+
+hgroup h1::before{
+	content: " twenty seventeen by other means ronald mcdonald ollie dos and don’ts:";
+}
+
+.subtitle::before{
+	content: " what mascots can teach us about branding by other means june twenty first twenty seventeen";
+}
+
+.subtitle::after{
+	content: " ronald mcdonald ollie dos and don’ts: what mascots can teach us about branding";
+}
+
 hgroup {
   background-color: var(--color-accent);
   padding: var(--space-md);
