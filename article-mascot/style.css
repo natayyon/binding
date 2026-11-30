@@ -30,7 +30,7 @@ body {
 
 }
 
-h1,em{
+h1,h2,em{
 	font-size: var(--space-md);
 	text-transform: lowercase;
 	/* width: fit-content; */
@@ -43,7 +43,7 @@ h1,em{
 }
 
 
-h1{
+h1,h2{
 	font-size: var(--space-md);
 	text-transform: lowercase;
 	/* width: fit-content; */
@@ -52,7 +52,9 @@ h1{
 	text-transform: lowercase;
 	letter-spacing: -0.01rem;
 	line-height: 2rem;
-	color:rgb(225, 219, 18);
+	color:var(--color-main);
+	color: var(--color-main);
+	font-weight: bold;
 
 }
 
