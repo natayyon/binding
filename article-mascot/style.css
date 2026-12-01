@@ -250,7 +250,6 @@ mark{
 
 p{
 color: var(--color-main);
-padding-block: .5rem;
 line-height: 1.5rem;
 background-color:rgb(255, 255, 255);
 margin-block-end: var(--space-sm);
@@ -457,7 +456,6 @@ font-size:var(--space-lg);
 	.right{
 		margin-inline-start: auto;
 		margin-inline-end: -14rem;
-		padding-block-start: var(--space-md);
 	}
 
 	article{
