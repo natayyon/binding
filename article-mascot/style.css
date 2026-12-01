@@ -423,6 +423,7 @@ font-size:var(--space-lg);
 .sidebysidesection{
 	display: flex;
 	flex-direction: column;
+	padding-block: var(--space-lg);
 }
 
 .note{
@@ -447,8 +448,15 @@ font-size:var(--space-lg);
 		width: 25%;
 	}
 
-	.highlight{
-		width: 40%;
+	.highlight,
+	.right{
+		width: 40rem;
+	}
+
+	.right{
+		margin-inline-start: auto;
+		margin-inline-end: -14rem;
+		padding-block-start: var(--space-md);
 	}
 }
 /* @media (width > 700px){
