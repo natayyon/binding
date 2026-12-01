@@ -278,12 +278,6 @@ section{
 }
 
 .calloutgray{
-	.calloutgray::before{
-	content:" the easiest thing to do is put on a new face.the easiest thing to do is put on a new face.the easiest thing to do is put on a new face. ";
-
-.calloutgray::after{
-	content: " fthe easiest thing to do is put on a new face.the easiest thing to do is put on a new face.the easiest thing to do is put on a new face. ";
-}
 	font-size: var(--space-md);
 	border-block: 0.1rem solid var(--color-main);
 	text-transform: lowercase;
@@ -292,8 +286,17 @@ section{
 	font-family: "Archivo";
 	text-transform: lowercase;
 	letter-spacing: -0.01rem;
-	line-height: 2rem;
-	color:var(--color-accent);
+	line-height: 2.3rem;
+	color:rgb(0 0 0 / 0.1);
+
+	&::before {
+		content: "the easiest thing to do is put on a new face. the easiest thing to do is put on a new face.";
+	}
+
+	&::after {
+		content: "the easiest thing to do is put on a new face. the easiest thing to do is put on a new face.";
+	}
+
 }
 
 .note{
