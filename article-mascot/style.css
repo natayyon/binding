@@ -27,6 +27,7 @@
 body {
 	margin:0;
 	font-family: Archivo;
+	overflow-x: clip;
 
 }
 
@@ -138,7 +139,7 @@ li:hover{
 
 h3{
 	margin: 0;
-	margin-block: var(--space-lg);
+	/* margin-block: var(--space-lg); */
 	padding:0rem;
 	/* background-color: rgb(0 0 0 / 0.1); */
 	font-family: "Archivo";
@@ -151,16 +152,51 @@ h3{
 	overflow: hidden;
 	@media (width > 700px){
 		font-size: 2.5rem;
-		margin-inline: -21rem;   /* cancels article's 20rem + section's 1rem */
+		margin-inline: -21rem;
+		/* cancels article's 20rem + section's 1rem */
 		padding-inline: var(--space-md);   /* same left edge as the hgroup */
 	}
 }
+
 
 h3::before,
 h3::after{
 	font-weight: 400;
 	color: rgb(0 0 0 / 0.1);
 }
+
+
+/* mobile-first: stacked, each element full width */
+.sidebysidesection {
+	display: flex;
+	flex-direction: column;
+
+	/* break out of the section's margin to span the full viewport */
+	width: 100vw;
+	margin-inline: calc(50% - 50vw);
+	padding: 0;
+
+	& p {
+		margin: 1rem;
+		/* no width set: on mobile each p stretches to fill the row */
+	}
+
+	/* desktop: side by side */
+	@media (width > 700px) {
+		flex-direction: row;
+		justify-content: space-between;
+		align-items: flex-start;
+
+		& .note {
+			flex: 0 0 calc(30vw - 2rem);
+		}
+
+		& .highlight {
+			flex: 0 0 calc(50vw - 2rem);
+		}
+	}
+}
+
 .lifeh3::before{
 	content:" for the rest of your life for the rest of your life for the rest of your life ";
 	@media (width > 700px){
