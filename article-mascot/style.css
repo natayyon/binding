@@ -75,6 +75,9 @@ hgroup h2::after {
 
 .author::before{
 	content: "ronald mcdonald ollie dos and don’ts:";
+	@media (width > 700px){
+		content: " ronald mcdonald ollie dos and don’ts: what mascots can teach us about branding by other means june twenty first twenty seventeen ronald mcdonald ollie dos and don’ts: what mascots can teach us about branding by other means june twenty first twenty seventeen ";
+	}
 }
 
 .date::before{
