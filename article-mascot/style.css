@@ -203,6 +203,34 @@ h3::after{
 	}
 }
 
+.sampleh3::before{
+	content:" Sample Applications Sample Applications Sample Applications Sample Applications ";
+	@media (width > 700px){
+		content: " Sample Applications Sample Applications Sample Applications Sample Applications ";
+	}
+}
+
+.sampleh3::after{
+	content: " Sample Applications Sample Applications Sample Applications Sample Applications ";
+	@media (width > 700px){
+		content: " Sample Applications Sample Applications Sample Applications Sample Applications ";
+	}
+}
+
+.lovinh3::before{
+	content:" I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It ";
+	@media (width > 700px){
+		content: " I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It ";
+	}
+}
+
+.lovinh3::after{
+	content: " I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It ";
+	@media (width > 700px){
+		content: " I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It ";
+	}
+}
+
 
 
 mark{
