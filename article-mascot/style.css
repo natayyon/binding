@@ -138,9 +138,9 @@ li:hover{
 
 h3{
 	margin: 0;
-	margin-block: var(--space-lg) var(--space-md);
-	padding: var(--space-md);
-	background-color: rgb(0 0 0 / 0.1);
+	margin-block: var(--space-lg);
+	padding:0rem;
+	/* background-color: rgb(0 0 0 / 0.1); */
 	font-family: "Archivo";
 	font-size: var(--space-md);
 	font-weight: bold;
@@ -149,19 +149,30 @@ h3{
 	text-transform: lowercase;
 	color: var(--color-main);
 	overflow: hidden;
+	@media (width > 700px){
+		font-size: 2.5rem;
+		margin-inline: -21rem;   /* cancels article's 20rem + section's 1rem */
+		padding-inline: var(--space-md);   /* same left edge as the hgroup */
+	}
 }
 
 h3::before,
 h3::after{
 	font-weight: 400;
-	color: rgba(255, 247, 104, 0.66);
+	color: rgb(0 0 0 / 0.1);
 }
-h3::before{
-	content:"for the rest of your life for the rest of your life for the rest of your life   ";
+.lifeh3::before{
+	content:" for the rest of your life for the rest of your lifefor the rest of your life ";
+	@media (width > 700px){
+		content: " for the rest of your life for the rest of your lifefor the rest of your life for the rest of your life for the rest of your lifefor the rest of your life ";
+	}
 }
 
-h3::after{
-	content: "for the rest of your life for the rest of your life for the rest of your life  ";
+.lifeh3::after{
+	content: " for the rest of your life for the rest of your life for the rest of your life  ";
+	@media (width > 700px){
+		content: " for the rest of your life for the rest of your lifefor the rest of your life for the rest of your life for the rest of your lifefor the rest of your life";
+	}
 }
 
 
