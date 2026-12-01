@@ -64,8 +64,10 @@ color: var(--color-main);
 font-weight: bold;
 }
 
-hgroup :is(h1, h2)::before,
-hgroup :is(h1, h2)::after {
+hgroup h1::before,
+hgroup h1::after,
+hgroup h2::before,
+hgroup h2::after {
 	font-weight: 400;
 	color: rgb(0 0 0 / 0.1);
 }
@@ -89,6 +91,10 @@ h1::before{
 
 .subtitle::after{
 	content: " ronald mcdonald ollie dos and don’ts: what mascots can teach us about branding";
+
+	@media (width > 700px){
+		content: " ronald mcdonald ollie dos and don’ts: what mascots can teach us about branding by other means june twenty first twenty seventeen ronald mcdonald ollie dos and don’ts: what mascots can teach us about branding by other means june twenty first twenty seventeen ronald mcdonald ollie dos and don’ts: what mascots can teach us about branding by other means june twenty first twenty seventeen ronald mcdonald ollie dos and don’ts: what mascots can teach us about branding by other means june twenty first twenty seventeen ";
+	}
 }
 
 hgroup {
@@ -297,7 +303,7 @@ font-size:var(--space-lg);
 	padding:2rem;
 }
 
-@media (width > 700px){
+/* @media (width > 700px){
 article{
 	margin:20rem;
 }
@@ -306,7 +312,7 @@ h3{
 	padding-block-start: var(--space-sm);
 
 }
-}
+} */
 
 
 nav {
@@ -329,4 +335,22 @@ nav li:nth-child(n) {
 
 nav li:first-child {
 	border: 0;
+}
+@media (width > 700px) {
+
+	hgroup {
+		font-size: 2.5rem;
+		line-height: 1.15;
+		height: 85vh;
+		overflow: hidden;
+		font-size: 2.5rem;
+		line-height: 1.15;
+	}
+
+	hgroup h1,
+	hgroup h2 {
+		display: inline;
+		font-size: inherit;
+		line-height: inherit;
+	}
 }
