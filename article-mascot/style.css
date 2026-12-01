@@ -162,30 +162,44 @@ h3::after{
 	color: rgb(0 0 0 / 0.1);
 }
 .lifeh3::before{
-	content:" for the rest of your life for the rest of your lifefor the rest of your life ";
+	content:" for the rest of your life for the rest of your life for the rest of your life ";
 	@media (width > 700px){
 		content: " for the rest of your life for the rest of your lifefor the rest of your life for the rest of your life for the rest of your life for the rest of your life ";
 	}
 }
 
-.snoopyh3::after{
-	content: " for the rest of your life for the rest of your life for the rest of your life  ";
+.lifeh3::after{
+	content: " for the rest of your life for the rest of your life for the rest of your life ";
 	@media (width > 700px){
-		content: " there is only one snoopy there is only one snoopy there is only one snoopy fthere is only one snoopy there is only one snoopy there is only one snoopy ";
+		content: " there is only one snoopy there is only one snoopy there is only one snoopy fthere is only one snoopy there is only one snoopy there is only one snoopy";
 	}
 }
 
 .snoopyh3::before{
-	content:" for the rest of your life for the rest of your lifefor the rest of your life ";
+	content:" there is only one snoopy there is only one snoopy there is only one snoopy ";
 	@media (width > 700px){
 		content: " there is only one snoopy there is only one snoopy there is only one snoopy fthere is only one snoopy there is only one snoopy there is only one snoopy ";
 	}
 }
 
-.lifeh3::after{
-	content: " for the rest of your life for the rest of your life for the rest of your life  ";
+.snoopyh3::after{
+	content: " there is only one snoopy there is only one snoopy there is only one snoopy ";
 	@media (width > 700px){
-		content: " for the rest of your life for the rest of your lifefor the rest of your life for the rest of your life for the rest of your lifefor the rest of your life";
+		content: " there is only one snoopy there is only one snoopy there is only one snoopy fthere is only one snoopy there is only one snoopy there is only one snoopy ";
+	}
+}
+
+.cornersh3::before{
+	content:" We Don’t Cut Corners When it Comes to Quality We Don’t Cut Corners When it Comes to Quality ";
+	@media (width > 700px){
+		content: " We Don’t Cut Corners When it Comes to Quality We Don’t Cut Corners When it Comes to Quality ";
+	}
+}
+
+.cornersh3::after{
+	content: " We Don’t Cut Corners When it Comes to Quality We Don’t Cut Corners When it Comes to Quality ";
+	@media (width > 700px){
+		content: " We Don’t Cut Corners When it Comes to Quality We Don’t Cut Corners When it Comes to Quality ";
 	}
 }
 
