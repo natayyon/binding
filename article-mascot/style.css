@@ -285,9 +285,10 @@ section{
 	content: " fthe easiest thing to do is put on a new face.the easiest thing to do is put on a new face.the easiest thing to do is put on a new face. ";
 }
 	font-size: var(--space-md);
+	border-block: 0.1rem solid var(--color-main);
 	text-transform: lowercase;
 	/* width: fit-content; */
-	padding-block-end: var(--space-lg);
+	padding-block: var(--space-md);
 	font-family: "Archivo";
 	text-transform: lowercase;
 	letter-spacing: -0.01rem;
