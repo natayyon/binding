@@ -515,23 +515,22 @@ nav {
 	position: sticky;
 	inset-block-start: -2.35rem;
 	z-index: 1;
-	background-color: white;
+	border-block-end: 0.1rem solid var(--color-main);
 }
 
 nav ul {
 	display: flex;
+	gap: 0.1rem;
 	border-block-end: 0.1rem solid black;
 }
 
 nav li:nth-child(n) {
 	padding: 0;
 	border: 0;
-	border-inline-start: 0.1rem solid black;
+	line-height: 3rem;
+	background-color: white;
 }
 
-nav li:first-child {
-	border: 0;
-}
 @media (width > 700px) {
 
 	hgroup {
