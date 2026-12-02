@@ -549,7 +549,28 @@ nav li:first-child {
 		line-height: inherit;
 	}
 }
+footer {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.1rem;
+	padding-block: 0.1rem;
+	background-color: var(--color-main);
+}
 
+footer {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.1rem;
+	padding-block: 0.1rem;
+	background-color: var(--color-main);
+}
+
+footer a {
+	flex-basis: 15rem;
+	flex-grow: 1;
+	padding: var(--space-md);
+	background-color: white;
+}
 
 /* mobile-first: stacked, each element full width */
 /* .sidebysidesection {
