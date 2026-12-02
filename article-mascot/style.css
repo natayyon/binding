@@ -400,8 +400,14 @@ section{
 	gap: var(--space-sm);
 }
 
-.blockquote2{
-	line-height:var(--space-md);
+.blockquotelong{
+	font-size: var(--space-md);
+	line-height: var(--line-height-tight);
+	gap: var(--space-md);
+}
+
+/* .blockquote2{
+	line-height:var(--space-lg);
 	margin-inline-start:var(--spacing-md);
 	padding-block-start:var(--spacing-sm);
 
@@ -411,7 +417,7 @@ section{
 	line-height:var(--space-md);
 	margin-inline-start:var(--spacing-xl);
 	padding-block-start:3rem;
-}
+} */
 
 .blackh3{
 font-size:var(--space-lg);
