@@ -470,6 +470,7 @@ font-size:var(--space-lg);
 	.right{
 		margin-inline-start: auto;
 		margin-inline-end: -14rem;
+		width: clamp(20rem, 50vw, 40rem);
 	}
 
 	article{
