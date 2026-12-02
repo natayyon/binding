@@ -15,16 +15,31 @@
 	--space-xxl:calc(var(--space-sm)*8);
 	--page-padding: clamp(var(--space-sm), 4vw, var(--space-md));
 
-		/* Line height */
+		/* line height */
 	--line-height: calc(var(--space-sm) * 2);
 	--line-height-tight: 1.15;
 
-	/* Color */
-	--color-bg:#b8b5b5;
-	--color-accent: #fff204;
-	--color-accent2: #111111;
-	--color-accent3:rgb(225, 219, 18);
-	--color-main:black;
+
+	/* Font */
+	--font: "Archivo";
+	--font: "Raleway";
+	--font-size: var(--space-md); /* 2rem */
+	--font-size-lg: calc(var(--space-sm) * 2.5); /* 2.5rem */
+	--font-weight: 400;
+	--font-weight-bold: calc(var(--font-weight) + 300); /* 700 */
+	--font-weight-black: calc(var(--font-weight) + 500); /* 900 */
+
+
+	/* color but Display P3 */
+	--text: color(display-p3 0 0 0);
+	--textsoft: color(display-p3 0.067 0.067 0.067);
+	--muted: color(display-p3 0 0 0 / 0.1);
+	--bg: color(display-p3 1 1 1);
+	--bgalt: color(display-p3 0.719 0.710 0.710);
+	--accent1: color(display-p3 0.991 0.951 0.318);
+	--accent1dark: color(display-p3 0.878 0.860 0.293);
+	--accent2: color(display-p3 0.558 0.907 0.977);
+	--accent3: color(display-p3 0.845 0.284 0.715);
 
 	--margin: 20rem;
 }
@@ -592,6 +607,7 @@ footer {
 	}
 	}
 }
+
 
 
 /* .blockquote2{
