@@ -252,7 +252,7 @@ p{
 color: var(--color-main);
 line-height: 1.5rem;
 background-color:rgb(255, 255, 255);
-margin-block-end: var(--space-sm);
+margin-block-end: var(--space-md);
 }
 
 strong{
@@ -282,7 +282,8 @@ span{
 }
 
 section{
-	margin:1rem;
+	margin-block:1rem;
+	margin-inline: 0;
 }
 
 .calloutgray{
@@ -296,6 +297,7 @@ section{
 	letter-spacing: -0.01rem;
 	line-height: 2.3rem;
 	color:rgba(0, 0, 0, 0.1);
+	margin-block: var(--space-lg);
 
 	@media (width > 700px){
 		margin-inline: -20rem;
@@ -372,7 +374,7 @@ section{
 	letter-spacing: -0.01rem;
 	/* margin:var(--space-sm); */
 	line-height: var(--space-sm);
-	margin:0;
+	margin-block: var(--space-lg);
 }
 
 .blockquote2{
@@ -457,7 +459,11 @@ font-size:var(--space-lg);
 	padding-block: var(--space-sm);
 	font-family: Archivo;
 	line-height: var(--space-shmd);
-	padding-inline: var(--space-md);
+	padding-inline: 0;
+}
+
+article{
+	padding-inline: var(--space-sm);
 }
 
 @media (width > 700px){
@@ -474,13 +480,12 @@ font-size:var(--space-lg);
 
 	.highlight,
 	.right{
-		width: 40rem;
+		width: clamp(20rem, 50vw, 40rem);
 	}
 
 	.right{
 		margin-inline-start: auto;
 		margin-inline-end: -14rem;
-		width: clamp(20rem, 50vw, 40rem);
 	}
 
 	article{
@@ -489,14 +494,11 @@ font-size:var(--space-lg);
 	}
 }
 
-article{
-	padding-inline: var(--space-sm);
-}
-
 .culturesection{
 display:flex;
 flex-direction: column;
 gap: var(--space-sm);
+margin-block: var(--space-lg);
 
 @media (width > 700px){
 	inline-size: 40rem;
