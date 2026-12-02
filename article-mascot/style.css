@@ -158,6 +158,7 @@ h3{
 		margin-inline: -21rem;
 		/* cancels article's 20rem + section's 1rem */
 		padding-inline: var(--space-md);   /* same left edge as the hgroup */
+		font-size: clamp(2rem, 3vw, 4rem);
 	}
 }
 
@@ -343,7 +344,6 @@ section{
 	line-height: 2rem;
 	color: var(--color-main);
 	background-color: var(--color-accent);
-
 }
 .rightalign{
 	display:block;
@@ -351,6 +351,8 @@ section{
 	font-size: var(--space-lg);
 	padding-block-start: 0;
 	padding-block-end: var(--space-md);
+	font-size: clamp(var(--space-md), 5vw, var(--space-lg));
+
 
 }
 
@@ -375,6 +377,7 @@ section{
 	/* margin:var(--space-sm); */
 	line-height: var(--space-sm);
 	margin-block: var(--space-lg);
+	gap: var(--space-sm);
 }
 
 .blockquote2{
