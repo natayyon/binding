@@ -303,14 +303,12 @@ section{
 		font-size: 2rem;
 		line-height: 1.15;
 	}
-
-	&::before,
-	&::after {
-		content: " the easiest thing to do is put on a new face. the easiest thing to do is put on a new face. ";
-
-		@media (width > 700px){
-			content: " the easiest thing to do is put on a new face. the easiest thing to do is put on a new face. the easiest thing to do is put on a new face. the easiest thing to do is put on a new face. ";
-		}
+}
+.facecallout::before,
+.facecallout::after{
+	content: " the easiest thing to do is put on a new face. the easiest thing to do is put on a new face. ";
+	@media (width > 700px){
+		content: " the easiest thing to do is put on a new face. the easiest thing to do is put on a new face. the easiest thing to do is put on a new face. the easiest thing to do is put on a new face. ";
 	}
 }
 
