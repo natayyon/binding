@@ -290,6 +290,7 @@ background-color:rgb(255, 255, 255);
 margin-block-end: var(--space-sm);
 padding-block:0;
 font-family: 'Raleway';
+font-size: 1.2rem;
 }
 
 strong{
