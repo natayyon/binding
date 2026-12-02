@@ -479,9 +479,6 @@ gap: var(--space-sm);
 }
 }
 
-
-
-
 nav {
 	position: sticky;
 	inset-block-start: -2.35rem;
