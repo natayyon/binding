@@ -297,14 +297,14 @@ section{
 	line-height: 2.3rem;
 	color:rgb(0 0 0 / 0.1);
 
-	&::before {
-		content: "the easiest thing to do is put on a new face. the easiest thing to do is put on a new face.";
-	}
-
+	&::before,
 	&::after {
-		content: "the easiest thing to do is put on a new face. the easiest thing to do is put on a new face.";
-	}
+		content: " the easiest thing to do is put on a new face. the easiest thing to do is put on a new face. ";
 
+		@media (width > 700px){
+			content: " the easiest thing to do is put on a new face. the easiest thing to do is put on a new face. the easiest thing to do is put on a new face. the easiest thing to do is put on a new face. ";
+		}
+	}
 }
 
 .bigcalloutquote{
