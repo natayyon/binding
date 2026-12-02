@@ -580,7 +580,7 @@ nav {
 	}
 
 	@media (width > 700px) {
-	nav span {
+	span {
 		display: inline;
 	}
 }
@@ -593,26 +593,27 @@ footer {
 	gap: 0.1rem;
 	padding-block: 0.1rem;
 	background-color: var(--color-main);
-}
 
-footer a {
+	a {
 	flex-basis: 15rem;
 	flex-grow: 1;
 	padding: var(--space-md);
 	background-color: white;
-}
 
-footer a:hover {
+	&:hover {
 	background-color: var(--color-accent);
-}
+	}
 
-footer a:nth-child(2):hover {
+	&:nth-child(2):hover {
 	background-color: #6DEAFC;
+	}
+
+	&:nth-child(3):hover {
+	background-color: #EA38BB;
+	}
+	}
 }
 
-footer a:nth-child(3):hover {
-	background-color: #EA38BB;
-}
 
 /* mobile-first: stacked, each element full width */
 /* .sidebysidesection {
