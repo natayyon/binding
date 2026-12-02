@@ -312,6 +312,15 @@ section{
 	}
 }
 
+.identitycallout::before,
+.identitycallout::after{
+	content: " the identity wasn’t capable of growing with the institution. ";
+	@media (width > 700px){
+		content: " the identity wasn’t capable of growing with the institution. the identity wasn’t capable of growing with the institution. the identity wasn’t capable of growing with the institution. ";
+	}
+}
+
+
 .bigcalloutquote{
 	font-size: var(--space-md);
 	font-weight: 900;
