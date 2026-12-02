@@ -406,6 +406,14 @@ section{
 	gap: var(--space-md);
 }
 
+.flip{
+	text-align: right;
+
+	.rightalign{
+		text-align: left;
+	}
+}
+
 /* .blockquote2{
 	line-height:var(--space-lg);
 	margin-inline-start:var(--spacing-md);
