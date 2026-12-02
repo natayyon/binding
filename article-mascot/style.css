@@ -572,6 +572,18 @@ footer a {
 	background-color: white;
 }
 
+footer a:hover {
+	background-color: var(--color-accent);
+}
+
+footer a:nth-child(2):hover {
+	background-color: #6DEAFC;
+}
+
+footer a:nth-child(3):hover {
+	background-color: #EA38BB;
+}
+
 /* mobile-first: stacked, each element full width */
 /* .sidebysidesection {
 	display: flex;
