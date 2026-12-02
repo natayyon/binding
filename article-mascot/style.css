@@ -104,23 +104,19 @@ h1::before{
 }
 
 hgroup {
-  background-color: var(--color-accent);
-  padding: var(--space-md);
-  min-height: 30vh;
-	container-type: ;
-}
+	background-color: var(--color-accent);
+	padding: var(--space-md);
+	font-size: clamp(2rem, 4vw, 2.5rem);
+	line-height: 1.1;
+	max-height: 60vh;
+	overflow: hidden;
 
-
-@media (width > 700px) {
-
-	hgroup {
-		font-size: 2.5rem;
+	@media (width > 700px){
+		font-size: clamp(2rem, 3vw, 2.5rem);
 		line-height: 1.15;
-		height: 95vh;
-		overflow: hidden;
-		font-size: 2.5rem;
-		line-height: 1.15;
+		height: 70vh;
 	}
+}
 
 	hgroup h1,
 	hgroup h2 {
@@ -128,7 +124,7 @@ hgroup {
 		font-size: inherit;
 		line-height: inherit;
 	}
-}
+
 
 li{
 	color:var(--color-main);
