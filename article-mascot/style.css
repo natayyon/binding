@@ -337,7 +337,7 @@ section{
 	letter-spacing: -0.01rem;
 	line-height: calc(var(--line-height) * var(--line-height-tight));
 	color:rgba(0, 0, 0, 0.1);
-	margin-block: var(--space-lg);
+	margin-block: var(--space-xl);
 
 	@media (width > 700px){
 		margin-inline: -20rem;
@@ -415,7 +415,7 @@ section{
 	letter-spacing: -0.01rem;
 	/* margin:var(--space-sm); */
 	line-height: calc(var(--line-height) * 0.5);
-	margin-block: var(--space-lg);
+	margin-block: var(--space-xl);
 	gap: var(--space-sm);
 }
 
