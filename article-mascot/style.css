@@ -614,33 +614,3 @@ footer {
 	}
 }
 
-
-/* mobile-first: stacked, each element full width */
-/* .sidebysidesection {
-	display: flex;
-	flex-direction: column;
-	justify-content: space-between; */
-
-	/* break out of the section's margin to span the full viewport */
-
-
-	/* & p {
-		margin: 1rem; */
-		/* no width set: on mobile each p stretches to fill the row */
-	/* } */
-
-	/* desktop: side by side */
-	/* @media (width > 700px) {
-		flex-direction: row;
-		justify-content: space-between;
-		align-items: flex-start; */
-
-		/* & .note {
-			flex: 0 0 calc(30vw - 2rem);
-		}
-
-		& .highlight {
-			flex: 0 0 calc(50vw - 2rem);
-		} */
-	}
-}
