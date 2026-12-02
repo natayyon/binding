@@ -531,6 +531,24 @@ nav li:nth-child(n) {
 	background-color: white;
 }
 
+nav a {
+	display: block;
+	padding-inline: var(--space-sm);
+}
+
+nav li:hover{
+	background-color: var(--color-accent);
+	color: var(--color-main);
+}
+
+nav li:nth-child(3):hover {
+	background-color: #6DEAFC;
+}
+
+nav li:nth-child(4):hover {
+	background-color: #EA38BB;
+}
+
 @media (width > 700px) {
 
 	hgroup {
