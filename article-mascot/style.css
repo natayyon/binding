@@ -320,6 +320,14 @@ section{
 	}
 }
 
+.knowncallout::before,
+.knowncallout::after{
+	content: " the clown’s performance relies on knowing how rather than knowing that. ";
+	@media (width > 700px){
+		content: " the clown’s performance relies on knowing how rather than knowing that. the clown’s performance relies on knowing how rather than knowing that. the clown’s performance relies on knowing how rather than knowing that. ";
+	}
+}
+
 
 .bigcalloutquote{
 	font-size: var(--space-md);
@@ -339,7 +347,9 @@ section{
 	display:block;
 	text-align: right;
 	font-size: var(--space-lg);
+	padding-block-start: 0;
 	padding-block-end: var(--space-md);
+
 }
 
 
