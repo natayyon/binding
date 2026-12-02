@@ -167,11 +167,11 @@ li{
 		background-color: var(--color-main);
 	}
 }
-
+/* 
 li:hover{
 	color:var(--color-accent);
 	background-color:var(--color-main);
-}
+} */
 
 
 h3{
