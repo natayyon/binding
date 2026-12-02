@@ -513,7 +513,7 @@ margin-block: var(--space-lg);
 
 nav {
 	position: sticky;
-	inset-block-start: -2.35rem;
+	inset-block-start: 0;
 	z-index: 1;
 	border-block-end: 0.1rem solid var(--color-main);
 }
@@ -521,14 +521,18 @@ nav {
 nav ul {
 	display: flex;
 	gap: 0.1rem;
-	border-block-end: 0.1rem solid black;
+	background-color: var(--color-main);
 }
 
-nav li:nth-child(n) {
+nav li {
 	padding: 0;
 	border: 0;
 	line-height: 3rem;
 	background-color: white;
+}
+
+nav li:first-child {
+	flex-grow: 1;
 }
 
 nav a {
