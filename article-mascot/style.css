@@ -8,13 +8,16 @@
 :root{
 	background-color: rgb(255, 255, 255);
 	--space-sm: 1rem;
-	/* --space-callout: calc(var(--space-sm)*1.5); */
 	--space-shmd: calc(var(--space-sm)*1.1);
 	--space-md: calc(var(--space-sm)*2);
 	--space-lg: calc(var(--space-sm)*3);
 	--space-xl: calc(var(--space-sm)*4);
 	--space-xxl:calc(var(--space-sm)*8);
 	--page-padding: clamp(var(--space-sm), 4vw, var(--space-md));
+
+		/* Line height */
+	--line-height: calc(var(--space-sm) * 2);
+	--line-height-tight: 1.15;
 
 	/* Color */
 	--color-bg:#b8b5b5;
@@ -41,7 +44,7 @@ h1,h2,em{
 	font-family: "Archivo";
 	text-transform: lowercase;
 	letter-spacing: -0.01rem;
-	line-height: 2rem;
+	line-height: var(--line-height);
 	color: var(--color-accent);
 }
 
@@ -107,13 +110,13 @@ hgroup {
 	background-color: var(--color-accent);
 	padding: var(--space-md);
 	font-size: clamp(2rem, 4vw, 2.5rem);
-	line-height: 1.1;
+	line-height: calc(var(--line-height-tight) - 0.05);
 	max-height: 60vh;
 	overflow: hidden;
 
 	@media (width > 700px){
 		font-size: clamp(2rem, 3vw, 2.5rem);
-		line-height: 1.15;
+		line-height: var(--line-height-tight);
 		height: 70vh;
 	}
 }
@@ -135,7 +138,7 @@ li{
 	font-family: Archivo;
 	text-transform: lowercase;
 	letter-spacing: -0.01rem;
-	line-height: 2rem;
+	line-height: var(--line-height);
 	/* margin:1rem; */
 	padding-inline-start: var(--space-md);
 	border-block-start: 0.1rem solid black;
@@ -164,7 +167,7 @@ h3{
 	font-family: "Archivo";
 	font-size: var(--space-md);
 	font-weight: bold;
-	line-height: 1.15;
+	line-height: var(--line-height-tight);
 	letter-spacing: -0.01rem;
 	text-transform: lowercase;
 	color: var(--color-main);
@@ -267,7 +270,7 @@ mark{
 
 p{
 color: var(--color-main);
-line-height: 1.5rem;
+line-height: calc(var(--line-height) * 0.75);
 background-color:rgb(255, 255, 255);
 margin-block-end: var(--space-sm);
 padding-block:0;
@@ -282,7 +285,7 @@ strong{
 	font-family: "Archivo";
 	text-transform: lowercase;
 	letter-spacing: -0.01rem;
-	line-height: 2rem;
+	line-height: var(--line-height);
 	color: var(--color-main);
 }
 
@@ -313,7 +316,7 @@ section{
 	font-family: "Archivo";
 	text-transform: lowercase;
 	letter-spacing: -0.01rem;
-	line-height: 2.3rem;
+	line-height: calc(var(--line-height) * var(--line-height-tight));
 	color:rgba(0, 0, 0, 0.1);
 	margin-block: var(--space-lg);
 
@@ -321,7 +324,7 @@ section{
 		margin-inline: -20rem;
 		padding-inline: var(--space-md);
 		font-size: 2rem;
-		line-height: 1.15;
+		line-height: var(--line-height-tight);
 	}
 }
 .facecallout::before,
@@ -392,7 +395,7 @@ section{
 	/* text-align: center; */
 	letter-spacing: -0.01rem;
 	/* margin:var(--space-sm); */
-	line-height: var(--space-sm);
+	line-height: calc(var(--line-height) * 0.5);
 	margin-block: var(--space-lg);
 	gap: var(--space-sm);
 }
@@ -421,7 +424,7 @@ font-size:var(--space-lg);
 	padding-block:1rem;
 	text-transform: lowercase;
 	letter-spacing: -0.01rem;
-	line-height: 2rem;
+	line-height: var(--line-height);
 	text-align: center;
 
 	&:nth-child(5){
@@ -438,7 +441,7 @@ font-size:var(--space-lg);
 	font-family: "Archivo";
 	text-transform: lowercase;
 	letter-spacing: -0.01rem;
-	line-height: 2rem;
+	line-height: var(--line-height);
 	color:rgb(225, 219, 18);
 	background-color: var(--color-accent);
 	padding:2rem;
@@ -478,7 +481,7 @@ font-size:var(--space-lg);
 	font-size: .7rem;
 	padding-block: var(--space-sm);
 	font-family: Archivo;
-	line-height: var(--space-shmd);
+	line-height: calc(var(--line-height) * 0.55);
 	padding-inline: 0;
 	padding-inline-start: var(--space-md);
 }
@@ -543,7 +546,7 @@ nav ul {
 nav li {
 	padding: 0;
 	border: 0;
-	line-height: 3rem;
+	line-height: calc(var(--line-height) * 1.5);
 	background-color: white;
 }
 
