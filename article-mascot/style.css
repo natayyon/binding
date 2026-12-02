@@ -110,6 +110,26 @@ hgroup {
 	container-type: ;
 }
 
+
+@media (width > 700px) {
+
+	hgroup {
+		font-size: 2.5rem;
+		line-height: 1.15;
+		height: 85vh;
+		overflow: hidden;
+		font-size: 2.5rem;
+		line-height: 1.15;
+	}
+
+	hgroup h1,
+	hgroup h2 {
+		display: inline;
+		font-size: inherit;
+		line-height: inherit;
+	}
+}
+
 li{
 	color:var(--color-main);
 	font-size: var(--space-shmd);
@@ -536,11 +556,18 @@ nav li:first-child {
 }
 
 nav a {
-	display: block;
 	padding-inline: var(--space-sm);
+	font-weight: 700;
+}
+nav span {
+	display: none;
+	padding: 0;
+	font: inherit;
+	font-weight: 400;
 }
 
-nav li:hover{
+nav li:nth-child(2),
+nav li:hover {
 	background-color: var(--color-accent);
 	color: var(--color-main);
 }
@@ -554,29 +581,9 @@ nav li:nth-child(4):hover {
 }
 
 @media (width > 700px) {
-
-	hgroup {
-		font-size: 2.5rem;
-		line-height: 1.15;
-		height: 85vh;
-		overflow: hidden;
-		font-size: 2.5rem;
-		line-height: 1.15;
-	}
-
-	hgroup h1,
-	hgroup h2 {
+	nav span {
 		display: inline;
-		font-size: inherit;
-		line-height: inherit;
 	}
-}
-footer {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 0.1rem;
-	padding-block: 0.1rem;
-	background-color: var(--color-main);
 }
 
 footer {
