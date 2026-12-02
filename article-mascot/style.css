@@ -468,6 +468,19 @@ article{
 	padding-inline: var(--space-sm);
 }
 
+.culturesection{
+display:flex;
+flex-direction: column;
+gap: var(--space-sm);
+
+@media (width > 700px){
+	inline-size: 40rem;
+	margin-inline-start: -20rem;
+}
+}
+
+
+
 
 nav {
 	position: sticky;
