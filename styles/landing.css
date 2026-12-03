@@ -18,3 +18,16 @@ hgroup {
 	content: " Natay Yonatan Twenty twenty six the brand has a face Natay Yonatan Twenty twenty six the brand has a ";
 }
 
+h1 {
+	&::before {
+		content: " Natay Yonatan Twenty twenty six the brand has a face Natay Yonatan Twenty twenty six the brand has a face ";
+	}
+
+	&::after {
+		content: " Natay Yonatan Twenty twenty six the brand has a face Natay Yonatan Twenty twenty six the brand has a face";
+
+		@media (width > 800px) {
+			content: " Natay Yonatan Twenty twenty six the brand has a face Natay Yonatan Twenty twenty six the brand has a face Natay Yonatan Twenty twenty six the brand has a face Natay Yonatan Twenty twenty six the brand has a face";
+		}
+	}
+}
