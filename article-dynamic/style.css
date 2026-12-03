@@ -168,3 +168,19 @@ h1{
 		}
 	}
 }
+
+.wallpaper{
+	&::before{
+		content:" wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper";
+		@media (width > 700px){
+			content: " wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper ";
+		}
+	}
+
+	&::after{
+		content: " wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper ";
+		@media (width > 700px){
+			content: " wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper ";
+		}
+	}
+}
