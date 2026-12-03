@@ -15,3 +15,32 @@ footer a:nth-child(2):hover{
 footer a:nth-child(3):hover{
 	background-color: var(--accent2);
 }
+
+.author::before{
+	content: "brand new worlds:";
+	@media (width > 800px){
+		content: "brand new worlds: corporate makeovers and dead logos andrew blauvelt twenty eleven brand new worlds: corporate makeovers and dead logos andrew blauvelt twenty eleven";
+	}
+}
+
+.date::before{
+	content: " corporate makeovers and dead logos";
+}
+
+h1::before{
+	content: " twenty eleven andrew blauvelt";
+}
+
+.subtitle{
+	&::before{
+		content: "  brand new worlds:";
+	}
+
+	&::after{
+		content: " brand new worlds: corporate makeovers and";
+
+		@media (width > 800px){
+			content: " brand new worlds: corporate makeovers and dead logos andrew blauvelt twenty eleven brand new worlds: corporate makeovers and dead logos andrew blauvelt twenty eleven brand new worlds: corporate makeovers and dead logos andrew blauvelt twenty eleven brand new worlds: corporate makeovers and dead logos andrew blauvelt twenty eleven ";
+		}
+	}
+}
