@@ -150,3 +150,21 @@ h1{
 		content: " components are defined, the more specified the identity becomes.components are defined, the more specified the identity becomes. ";
 	}
 }
+
+/* headings */
+
+.container{
+	&::before{
+		content:" container container container container container container container container container container container";
+		@media (width > 700px){
+			content: " container container container container container container container container containercontainer container container container container container";
+		}
+	}
+
+	&::after{
+		content: " container container container container container container container container container container container";
+		@media (width > 700px){
+			content: " container container container container container container container container containercontainer container container container container container";
+		}
+	}
+}
