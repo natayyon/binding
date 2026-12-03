@@ -32,6 +32,10 @@
 	--bg: color(display-p3 1 1 1);
 	--bgalt: color(display-p3 0.719 0.710 0.710);
 	--accent1: color(display-p3 0.991 0.951 0.318);
+	--accent1dark: color(display-p3 0.878 0.860 0.293);
+	--accent2: color(display-p3 0.558 0.907 0.977);
+	--accent3: color(display-p3 0.845 0.284 0.715);
 
+	background-color:color(display-p3 1 1 1);
 }
 
