@@ -446,6 +446,13 @@ font-size:var(--space-lg);
 	}
 }
 
+blockquote{
+	font-weight: 700;
+	font-family: var(--font);
+	text-align: left;
+	margin-inline-start: 1rem;
+}
+
 .h1look{
 	font-size: var(--space-md);
 	text-transform: lowercase;
