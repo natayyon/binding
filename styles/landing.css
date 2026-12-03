@@ -1,23 +1,12 @@
-.author::before{
-	content: "Paul Davis Twenty Fifteen Dynamic Identities Paul Davis Twenty Fifteen Dynamic Identities";
-	@media (width > 800px){
-		content: "Paul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic Identities";
+
+.author::before {
+	content: "Natay Yonatan Twenty twenty six the brand has a face Natay Yonatan Twenty twenty six the brand has a face ";
+
+	@media (width > 800px) {
+		content: "Natay Yonatan Twenty twenty six the brand has a face Natay Yonatan Twenty twenty six the brand has a face Natay Yonatan Twenty twenty six the brand has a face ";
 	}
 }
 
-.date::before{
-	content: "Paul Davis Twenty Fifteen Dynamic Identities";
+.date::before {
+	content: " Natay Yonatan Twenty twenty six the brand has a face Natay Yonatan Twenty twenty six the brand has a ";
 }
-
-h1{
-	&::before{
-	content: "Paul Davis Twenty Fifteen Dynamic Identities Paul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic Identities";}
-
-	&::after{
-		content: "Paul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic Identities";}
-
-		@media (width > 800px){
-			content: " Paul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic Identities";
-		}
-	}
-
