@@ -237,6 +237,8 @@ li{
 	line-height: var(--space-sm);
 	margin:0;
 	margin-inline-end:0;
+
+	/* helps it break better and maintains space */
 	@media (width > 700px){
 		margin-inline-end: calc(var(--space-shmd) * -2);
 	}
