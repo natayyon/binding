@@ -20,7 +20,7 @@ h1::before{
 	}
 
 	&::after{
-		content: " ronald mcdonald ollie dos and don’ts: what mascots can teach us about branding";
+		content: " ronald mcdonald ollie dos and don’ts: what mascots can";
 
 		@media (width > 700px){
 			content: " ronald mcdonald ollie dos and don’ts: what mascots can teach us about branding by other means june twenty first twenty seventeen ronald mcdonald ollie dos and don’ts: what mascots can teach us about branding by other means june twenty first twenty seventeen ronald mcdonald ollie dos and don’ts: what mascots can teach us about branding by other means june twenty first twenty seventeen ronald mcdonald ollie dos and don’ts: what mascots can teach us about branding by other means june twenty first twenty seventeen ";

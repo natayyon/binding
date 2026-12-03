@@ -29,7 +29,7 @@
 
 	--text: color(display-p3 0 0 0);
 	--textsoft: color(display-p3 0.067 0.067 0.067);
-	--muted: color(display-p3 0 0 0 / 0.2); /* this is for opacity */
+	--muted: color(display-p3 0 0 0 / 0.15); /* this is for opacity */
 	--bg: color(display-p3 1 1 1);
 	--bgalt: color(display-p3 0.719 0.710 0.710);
 	--accent1: color(display-p3 0.991 0.951 0.318);
