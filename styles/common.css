@@ -49,6 +49,67 @@ body {
 	overflow-x: clip; /* this stops the sideways scrolling from the pulled out h3s since the content extends beyond the screen */
 }
 
+nav {
+	position: sticky;
+	inset-block-start: 0;
+	z-index: 1;
+	border-block-end: 0.1rem solid var(--text);
+
+	ul {
+		display: flex;
+		gap: 0.1rem;
+		background-color: var(--text);
+	}
+
+	li {
+		padding: 0;
+		border: 0;
+		line-height: calc(var(--line-height) * 1.5);
+		background-color: var(--bg);
+
+		/* &:first-child {
+			flex-grow: 1;
+		} */
+
+		&:nth-child(2),
+		&:hover {
+			flex-grow: 1;
+			background-color: var(--accent1);
+			color: var(--text);
+		}
+
+		&:nth-child(4):hover {
+			background-color: var(--accent2);
+		}
+
+		&:nth-child(5):hover {
+			background-color: var(--accent3);
+		}
+	}
+
+	a {
+		padding-inline: var(--space-sm);
+		font-weight: var(--font-weight-bold);
+	}
+
+	span {
+		display: none;
+		padding: 0;
+		/* same font as the rest of the nav link (replaces font: inherit) */
+		font-family: var(--font);
+		font-size: var(--space-shmd);
+		line-height: calc(var(--line-height) * 1.5);
+		font-weight: var(--font-weight);
+
+		@media (width > 700px) {
+			display: inline;
+		}
+	}
+	.logo img {
+		block-size: var(--space-md);
+	}
+}
+
 h1,h2,em{
 	font-size:var(--font-size);
 	text-transform:lowercase;
@@ -419,64 +480,6 @@ article{
 	/* just the width */
 		inline-size: 40rem;
 		margin-inline-start: calc(var(--margin) * -1);
-	}
-}
-
-
-nav {
-	position: sticky;
-	inset-block-start: 0;
-	z-index: 1;
-	border-block-end: 0.1rem solid var(--text);
-
-	ul {
-		display: flex;
-		gap: 0.1rem;
-		background-color: var(--text);
-	}
-
-	li {
-		padding: 0;
-		border: 0;
-		line-height: calc(var(--line-height) * 1.5);
-		background-color: var(--bg);
-
-		&:first-child {
-			flex-grow: 1;
-		}
-
-		&:nth-child(2),
-		&:hover {
-			background-color: var(--accent1);
-			color: var(--text);
-		}
-
-		&:nth-child(3):hover {
-			background-color: var(--accent2);
-		}
-
-		&:nth-child(4):hover {
-			background-color: var(--accent3);
-		}
-	}
-
-	a {
-		padding-inline: var(--space-sm);
-		font-weight: var(--font-weight-bold);
-	}
-
-	span {
-		display: none;
-		padding: 0;
-		/* same font as the rest of the nav link (replaces font: inherit) */
-		font-family: var(--font);
-		font-size: var(--space-shmd);
-		line-height: calc(var(--line-height) * 1.5);
-		font-weight: var(--font-weight);
-
-		@media (width > 700px) {
-			display: inline;
-		}
 	}
 }
 
