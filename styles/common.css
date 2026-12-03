@@ -29,7 +29,7 @@
 
 	--text: color(display-p3 0 0 0);
 	--textsoft: color(display-p3 0.067 0.067 0.067);
-	--muted: color(display-p3 0 0 0 / 0.1); /* this is for opacity */
+	--muted: color(display-p3 0 0 0 / 0.2); /* this is for opacity */
 	--bg: color(display-p3 1 1 1);
 	--bgalt: color(display-p3 0.719 0.710 0.710);
 	--accent1: color(display-p3 0.991 0.951 0.318);
@@ -109,6 +109,23 @@ nav {
 	.logo img {
 		block-size: var(--space-md);
 	}
+
+	@media (width < 800px) {
+		li {
+			line-height: var(--line-height);
+		}
+
+		a {
+			font-size: 0.8rem;
+			padding-inline: 0.5rem;
+			/* this is keeping the brand has a face on one line */
+			white-space: nowrap;
+		}
+
+		/* .logo img {
+			block-size: 1.5rem;
+		} */
+	}
 }
 
 h1,h2,em{
@@ -176,7 +193,7 @@ h3{
 	margin: 0;
 	margin-block: var(--space-xl) var(--space-md);
 	padding:0rem;
-	padding-block-start: var(--space-lg);
+	padding-block-start: var(--space-md);
 	margin-block-end: var(--space-md);
 	font-family: var(--font);
 	font-size: var(--font-size);
