@@ -24,7 +24,7 @@ h1{
 	&::after{
 		content: "Paul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic Identities";}
 
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " Paul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic Identities";
 		}
 	}
@@ -35,14 +35,14 @@ h1{
 .lifeh3{
 	&::before{
 		content:" for the rest of your life for the rest of your life for the rest of your life ";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " for the rest of your life for the rest of your lifefor the rest of your life for the rest of your life for the rest of your life for the rest of your life ";
 		}
 	}
 
 	&::after{
 		content: " for the rest of your life for the rest of your life for the rest of your life ";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " for the rest of your life for the rest of your lifefor the rest of your life for the rest of your life for the rest of your life for the rest of your life";
 		}
 	}
@@ -51,14 +51,14 @@ h1{
 .snoopyh3{
 	&::before{
 		content:" there is only one snoopy there is only one snoopy there is only one snoopy ";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " there is only one snoopy there is only one snoopy there is only one snoopy fthere is only one snoopy there is only one snoopy there is only one snoopy ";
 		}
 	}
 
 	&::after{
 		content: " there is only one snoopy there is only one snoopy there is only one snoopy ";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " there is only one snoopy there is only one snoopy there is only one snoopy fthere is only one snoopy there is only one snoopy there is only one snoopy ";
 		}
 	}
@@ -67,14 +67,14 @@ h1{
 .cornersh3{
 	&::before{
 		content:" We Don’t Cut Corners When it Comes to Quality We Don’t Cut Corners When it Comes to Quality ";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " We Don’t Cut Corners When it Comes to Quality We Don’t Cut Corners When it Comes to Quality ";
 		}
 	}
 
 	&::after{
 		content: " We Don’t Cut Corners When it Comes to Quality We Don’t Cut Corners When it Comes to Quality ";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " We Don’t Cut Corners When it Comes to Quality We Don’t Cut Corners When it Comes to Quality ";
 		}
 	}
@@ -83,14 +83,14 @@ h1{
 .sampleh3{
 	&::before{
 		content:" Sample Applications Sample Applications Sample Applications Sample Applications ";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " Sample Applications Sample Applications Sample Applications Sample Applications ";
 		}
 	}
 
 	&::after{
 		content: " Sample Applications Sample Applications Sample Applications Sample Applications ";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " Sample Applications Sample Applications Sample Applications Sample Applications ";
 		}
 	}
@@ -99,14 +99,14 @@ h1{
 .lovinh3{
 	&::before{
 		content:" I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It ";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It ";
 		}
 	}
 
 	&::after{
 		content: " I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It ";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It ";
 		}
 	}
@@ -118,7 +118,7 @@ h1{
 .facecallout::before,
 .facecallout::after{
 	content: " the easiest thing to do is put on a new face. the easiest thing to do is put on a new face. ";
-	@media (width > 700px){
+	@media (width > 800px){
 		content: " the easiest thing to do is put on a new face. the easiest thing to do is put on a new face. the easiest thing to do is put on a new face. the easiest thing to do is put on a new face. ";
 	}
 }
@@ -134,7 +134,7 @@ h1{
 .knowncallout::before,
 .knowncallout::after{
 	content: " the clown’s performance relies on knowing how rather than knowing that. ";
-	@media (width > 700px){
+	@media (width > 800px){
 		content: " the clown’s performance relies on knowing how rather than knowing that. the clown’s performance relies on knowing how rather than knowing that. the clown’s performance relies on knowing how rather than knowing that. ";
 	}
 }
@@ -156,14 +156,14 @@ h1{
 .container{
 	&::before{
 		content:" container container container container container container container container container container container";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " container container container container container container container container containercontainer container container container container container";
 		}
 	}
 
 	&::after{
 		content: " container container container container container container container container container container container";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " container container container container container container container container containercontainer container container container container container";
 		}
 	}
@@ -172,15 +172,32 @@ h1{
 .wallpaper{
 	&::before{
 		content:" wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper ";
 		}
 	}
 
 	&::after{
 		content: " wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper ";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper wallpaper ";
 		}
 	}
 }
+
+.dna{
+	&::before{
+		content:" dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna";
+		@media (width > 800px){
+			content: " dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna ";
+		}
+	}
+
+	&::after{
+		content: "dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna";
+		@media (width > 800px){
+			content: "dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna dna";
+		}
+	}
+}
+

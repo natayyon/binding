@@ -1,7 +1,7 @@
 
 .author::before{
 	content: "ronald mcdonald ollie dos and don’ts:";
-	@media (width > 700px){
+	@media (width > 800px){
 		content: "ronald mcdonald ollie dos and don’ts: what mascots can teach us about branding by other means june twenty first twenty seventeen ronald mcdonald ollie dos and don’ts: what mascots can teach us about branding by other means june twenty first twenty seventeen";
 	}
 }
@@ -22,7 +22,7 @@ h1::before{
 	&::after{
 		content: " ronald mcdonald ollie dos and don’ts: what mascots can";
 
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " ronald mcdonald ollie dos and don’ts: what mascots can teach us about branding by other means june twenty first twenty seventeen ronald mcdonald ollie dos and don’ts: what mascots can teach us about branding by other means june twenty first twenty seventeen ronald mcdonald ollie dos and don’ts: what mascots can teach us about branding by other means june twenty first twenty seventeen ronald mcdonald ollie dos and don’ts: what mascots can teach us about branding by other means june twenty first twenty seventeen ";
 		}
 	}
@@ -34,14 +34,14 @@ h1::before{
 .lifeh3{
 	&::before{
 		content:" for the rest of your life for the rest of your life for the rest of your life ";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " for the rest of your life for the rest of your lifefor the rest of your life for the rest of your life for the rest of your life for the rest of your life ";
 		}
 	}
 
 	&::after{
 		content: " for the rest of your life for the rest of your life for the rest of your life ";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " for the rest of your life for the rest of your lifefor the rest of your life for the rest of your life for the rest of your life for the rest of your life";
 		}
 	}
@@ -50,14 +50,14 @@ h1::before{
 .snoopyh3{
 	&::before{
 		content:" there is only one snoopy there is only one snoopy there is only one snoopy ";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " there is only one snoopy there is only one snoopy there is only one snoopy fthere is only one snoopy there is only one snoopy there is only one snoopy ";
 		}
 	}
 
 	&::after{
 		content: " there is only one snoopy there is only one snoopy there is only one snoopy ";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " there is only one snoopy there is only one snoopy there is only one snoopy fthere is only one snoopy there is only one snoopy there is only one snoopy ";
 		}
 	}
@@ -66,14 +66,14 @@ h1::before{
 .cornersh3{
 	&::before{
 		content:" We Don’t Cut Corners When it Comes to Quality We Don’t Cut Corners When it Comes to Quality ";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " We Don’t Cut Corners When it Comes to Quality We Don’t Cut Corners When it Comes to Quality ";
 		}
 	}
 
 	&::after{
 		content: " We Don’t Cut Corners When it Comes to Quality We Don’t Cut Corners When it Comes to Quality ";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " We Don’t Cut Corners When it Comes to Quality We Don’t Cut Corners When it Comes to Quality ";
 		}
 	}
@@ -82,14 +82,14 @@ h1::before{
 .sampleh3{
 	&::before{
 		content:" Sample Applications Sample Applications Sample Applications Sample Applications ";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " Sample Applications Sample Applications Sample Applications Sample Applications ";
 		}
 	}
 
 	&::after{
 		content: " Sample Applications Sample Applications Sample Applications Sample Applications ";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " Sample Applications Sample Applications Sample Applications Sample Applications ";
 		}
 	}
@@ -98,14 +98,14 @@ h1::before{
 .lovinh3{
 	&::before{
 		content:" I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It ";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It ";
 		}
 	}
 
 	&::after{
 		content: " I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It ";
-		@media (width > 700px){
+		@media (width > 800px){
 			content: " I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It ";
 		}
 	}
@@ -117,7 +117,7 @@ h1::before{
 .facecallout::before,
 .facecallout::after{
 	content: " the easiest thing to do is put on a new face. the easiest thing to do is put on a new face. ";
-	@media (width > 700px){
+	@media (width > 800px){
 		content: " the easiest thing to do is put on a new face. the easiest thing to do is put on a new face. the easiest thing to do is put on a new face. the easiest thing to do is put on a new face. ";
 	}
 }
@@ -125,7 +125,7 @@ h1::before{
 .identitycallout::before,
 .identitycallout::after{
 	content: " the identity wasn’t capable of growing with the institution. ";
-	@media (width > 700px){
+	@media (width > 800px){
 		content: " the identity wasn’t capable of growing with the institution. the identity wasn’t capable of growing with the institution. the identity wasn’t capable of growing with the institution. ";
 	}
 }
@@ -133,7 +133,7 @@ h1::before{
 .knowncallout::before,
 .knowncallout::after{
 	content: " the clown’s performance relies on knowing how rather than knowing that. ";
-	@media (width > 700px){
+	@media (width > 800px){
 		content: " the clown’s performance relies on knowing how rather than knowing that. the clown’s performance relies on knowing how rather than knowing that. the clown’s performance relies on knowing how rather than knowing that. ";
 	}
 }
