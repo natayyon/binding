@@ -336,3 +336,36 @@ li{
 		color:var(--textsoft);
 	}
 }
+
+
+blockquote{
+	font-weight: var(--font-weight-bold);
+	font-family: var(--font);
+	text-align: left;
+	margin-inline-start: var(--space-sm);
+}
+
+.h1look{
+	font-size: var(--font-size);
+	text-transform: lowercase;
+	/* width: fit-content; */
+	padding-block-end: var(--space-lg);
+	font-family: var(--font);
+	text-transform: lowercase;
+	letter-spacing: -0.01rem;
+	line-height: var(--line-height);
+	color: var(--accent1dark);
+	background-color: var(--accent1);
+	padding: var(--space-md);
+}
+
+.note{
+	text-transform: uppercase;
+	font-weight: var(--font-weight);
+	font-size: .9rem;
+	padding-block: var(--space-sm);
+	font-family: var(--font2);
+	line-height: calc(var(--line-height) * 0.65);
+	padding-inline: 0;
+	padding-inline-start: var(--space-md);
+}
