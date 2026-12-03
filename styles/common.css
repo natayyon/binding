@@ -135,10 +135,10 @@ em{
 
 hgroup {
 	background-color: var(--accent1);
-	padding: var(--space-xl);
+	padding: var(--space-md);
 	padding-block-start: var(--space-xl);
 	padding-block-end: var(--space-xl);
-	min-block-size: 66vh;
+	min-block-size: 55vh;
 	font-size: clamp(var(--font-size), 4vw, var(--font-size-lg)); /* text gets bigger on bigger screens, but never smaller than 2rem or bigger than 2.5rem */
 	line-height: calc(var(--line-height-tight) - 0.05);
 	max-height: 80vh;
@@ -266,9 +266,9 @@ li{
 	padding-inline-start: var(--space-md);
 	border-block-start: 0.1rem solid var(--text);
 
-	&:nth-child(5){
+	/* &:nth-child(5){
 		border-block-end:0.1rem solid var(--text);
-	}
+	} */
 	&:nth-child(13){
 		border-block-end:0.1rem solid var(--text);
 		background-color: var(--text);
