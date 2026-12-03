@@ -237,6 +237,9 @@ li{
 	line-height: var(--space-sm);
 	margin:0;
 	margin-inline-end:0;
+	@media (width > 700px){
+		margin-inline-end: calc(var(--space-shmd) * -2);
+	}
 }
 
 /* long streched callouts*/
