@@ -235,6 +235,7 @@ li{
 	letter-spacing: -0.01rem;
 	line-height: var(--space-sm);
 	margin:0;
+	margin-inline-end: calc(var(--space-shmd) * -2);
 }
 
 .blockquote2{
@@ -348,7 +349,6 @@ blockquote{
 .h1look{
 	font-size: var(--font-size);
 	text-transform: lowercase;
-	/* width: fit-content; */
 	padding-block-end: var(--space-lg);
 	font-family: var(--font);
 	text-transform: lowercase;
@@ -369,3 +369,40 @@ blockquote{
 	padding-inline: 0;
 	padding-inline-start: var(--space-md);
 }
+
+section{
+	margin-block: var(--space-sm);
+	margin-inline: 0;
+}
+
+article{
+	padding-inline: var(--space-sm);
+
+	@media (width > 700px){
+		margin: var(--margin);
+		margin-block: var(--space-xl);
+		padding-inline: 0;
+	}
+}
+
+.sidebysidesection{
+	display: flex;
+	flex-direction: column;
+	padding-block: var(--space-lg);
+
+	@media (width > 700px){
+		flex-direction: row;
+		justify-content: space-between;
+		margin-inline-start: calc(var(--margin) * -1);
+		margin-inline-end: -14rem;
+
+		.note{
+			inline-size: 25%;
+		}
+	}
+}
+
+
+
+
+
