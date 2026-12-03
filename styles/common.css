@@ -39,3 +39,9 @@
 	background-color:color(display-p3 1 1 1);
 }
 
+body {
+	margin:0;
+	font-family: var(--font);
+	overflow-x: clip; /* this stops the sideways scrolling from the pulled out h3s since the content extends beyond the screen */
+}
+
