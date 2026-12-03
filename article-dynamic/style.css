@@ -126,7 +126,7 @@ h1{
 .identitycallout::before,
 .identitycallout::after{
 	content: " the identity wasn’t capable of growing with the institution. ";
-	@media (width > 700px){
+	@media (width > 800px){
 		content: " the identity wasn’t capable of growing with the institution. the identity wasn’t capable of growing with the institution. the identity wasn’t capable of growing with the institution. ";
 	}
 }
@@ -136,5 +136,22 @@ h1{
 	content: " the clown’s performance relies on knowing how rather than knowing that. ";
 	@media (width > 700px){
 		content: " the clown’s performance relies on knowing how rather than knowing that. the clown’s performance relies on knowing how rather than knowing that. the clown’s performance relies on knowing how rather than knowing that. ";
+	}
+}
+
+.calloutgray{
+	margin-inline: var(--space-sm);
+
+}
+
+.ptextbigger{
+--font-size-lg: calc(var(--space-sm) * 8);
+}
+
+.facecallout::before,
+.facecallout::after{
+	content: " components are defined, the more specified the identity becomes.components are defined, the more specified the identity becomes. ";
+	@media (width > 800px){
+		content: " components are defined, the more specified the identity becomes.components are defined, the more specified the identity becomes. ";
 	}
 }
