@@ -31,3 +31,24 @@ h1 {
 		}
 	}
 }
+
+.intro {
+	margin-block-end: var(--space-lg);
+}
+
+li {
+		border-block-start: 0.1rem solid var(--text);
+		background-color: var(--bg);
+
+		&:nth-child(1):hover {
+			background-color: var(--accent1);
+		}
+
+		&:nth-child(2):hover {
+			background-color: var(--accent2);
+		}
+
+		&:nth-child(3):hover {
+			background-color: var(--accent3);
+		}
+	}
