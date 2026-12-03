@@ -254,3 +254,19 @@ h1{
 	}
 }
 
+.generative{
+	&::before{
+		content:" generative generative generative generative generative generative generative generative generative";
+		@media (width > 800px){
+			content: " generative generative generative generative generative generative generative generative generative";
+		}
+	}
+
+	&::after{
+		content: " generative generative generative generative generative generative generative generative generative";
+		@media (width > 800px){
+			content: " generative generative generative generative generative generative generative generative generative ";
+		}
+	}
+}
+
