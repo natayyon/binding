@@ -71,7 +71,7 @@ hgroup {
 	background-color: var(--accent1);
 	padding: var(--space-md);
 	min-height: 85vh;
-	font-size: clamp(var(--font-size), 4vw, var(--font-size-lg));
+	font-size: clamp(var(--font-size), 4vw, var(--font-size-lg)); /* text gets bigger on bigger screens, but never smaller than 2rem or bigger than 2.5rem */
 	line-height: calc(var(--line-height-tight) - 0.05);
 	max-height: 60vh;
 	overflow: hidden;
@@ -82,3 +82,16 @@ hgroup {
 		height: 70vh;
 	}
 }
+
+h1,
+	h2 {
+		display: inline;
+		font-size: clamp(var(--font-size), 4vw, var(--font-size-lg)); /* makes the h1 and h2 the same size as the hgroup */
+
+		line-height: calc(var(--line-height-tight) - 0.05);
+
+		@media (width > 700px){
+			font-size: clamp(var(--font-size), 3vw, var(--font-size-lg));
+			line-height: var(--line-height-tight);
+		}
+	}
