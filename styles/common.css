@@ -253,3 +253,27 @@ li{
 	padding-block-end: var(--space-xl);
 }
 
+/* long streched callouts*/
+.calloutgray{
+	font-size: var(--font-size);
+	border-block: 0.1rem solid var(--text);
+	text-transform: lowercase;
+	padding-block: var(--space-md);
+	font-family: var(--font);
+	text-transform: lowercase;
+	letter-spacing: -0.01rem;
+	line-height: calc(var(--line-height) * var(--line-height-tight));
+	color: var(--muted);
+	background-color: var(--color-accen);
+	margin-block: var(--space-xl);
+
+	@media (width > 700px){
+		/* pulls it out to the edges of the screen -20rem */
+		margin-inline: calc(var(--margin) * -1);
+		padding-inline: var(--space-md);
+		font-size: var(--font-size);
+		line-height: var(--line-height-tight);
+	}
+}
+
+
