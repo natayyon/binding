@@ -91,10 +91,10 @@ li{
 	}
 }
 
-li:hover{
+/* li:hover{
 	color:var(--color-accent);
 	background-color:var(--color-main);
-}
+} */
 
 
 h3{
@@ -279,5 +279,5 @@ h3{
 }
 }
 .idk{
-	padding-block-end: 4rem;
+	padding-inline-end: 4rem;
 }

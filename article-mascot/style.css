@@ -22,7 +22,7 @@
 
 	/* Font */
 	--font: "Archivo";
-	--font: "Raleway";
+	--font2: "Raleway";
 	--font-size: var(--space-md); /* 2rem */
 	--font-size-lg: calc(var(--space-sm) * 2.5); /* 2.5rem */
 	--font-weight: 400;
@@ -167,12 +167,6 @@ li{
 		background-color: var(--color-main);
 	}
 }
-/* 
-li:hover{
-	color:var(--color-accent);
-	background-color:var(--color-main);
-} */
-
 
 h3{
 	margin: 0;
@@ -194,7 +188,7 @@ h3{
 		margin-inline: -21rem;
 		/* cancels article's 20rem + section's 1rem */
 		padding-inline: var(--space-md);   /* same left edge as the hgroup */
-		font-size: clamp(2rem, 3vw, 4rem);
+		font-size: clamp(2rem, 3vw, 5.5rem);
 	}
 }
 
