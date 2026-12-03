@@ -187,3 +187,29 @@ span{
 	color: var(--text);
 }
 
+/* li */
+
+li{
+	color:var(--text);
+	font-size: var(--space-shmd);
+	text-transform: lowercase;
+	padding-block: var(--space-sm);
+	font-family: var(--font);
+	text-transform: lowercase;
+	letter-spacing: -0.01rem;
+	line-height: var(--line-height);
+	padding-inline-start: var(--space-md);
+	border-block-start: 0.1rem solid var(--text);
+
+	&:nth-child(5){
+		border-block-end:0.1rem solid var(--text);
+	}
+	&:nth-child(13){
+		border-block-end:0.1rem solid var(--text);
+		background-color: var(--text);
+	}
+	&:hover{
+		color:var(--accent1);
+		background-color:var(--text);
+	}
+}
