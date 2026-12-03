@@ -297,3 +297,42 @@ li{
 	padding-block-end: var(--space-md);
 	font-size: clamp(var(--space-md), 5vw, var(--space-lg));
 }
+
+
+/* design obscures complexity */
+.blockquote{
+	/* everything else comes from the shared base above */
+	line-height: calc(var(--line-height) * 0.5);
+	margin-block: var(--space-xl);
+	gap: var(--space-sm);
+}
+/* evolving document */
+.blockquotelong{
+	font-size: var(--font-size);
+	line-height: var(--line-height-tight);
+	gap: var(--space-md);
+}
+/*  truth is slippery had to flip the direction of the words */
+.flip{
+	text-align: right;
+
+	.rightalign{
+		text-align: left;
+	}
+}
+
+/* culture list */
+.culture{
+	font-size: var(--font-size);
+	text-transform: lowercase;
+	padding-block: var(--space-sm);
+	text-transform: lowercase;
+	letter-spacing: -0.01rem;
+	line-height: var(--line-height);
+	text-align: center;
+
+	&:nth-child(5){
+		background-color:var(--accent1);
+		color:var(--textsoft);
+	}
+}
