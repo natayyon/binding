@@ -134,7 +134,7 @@ em{
 
 hgroup {
 	background-color: var(--accent1);
-	padding: var(--space-xl);
+	padding: var(--space-xxl);
 	padding-block-start: var(--space-xl);
 	padding-block-end: var(--space-xl);
 	min-block-size: 66vh;
