@@ -433,5 +433,91 @@ article{
 }
 
 
+nav {
+	position: sticky;
+	inset-block-start: 0;
+	z-index: 1;
+	border-block-end: 0.1rem solid var(--text);
+
+	ul {
+		display: flex;
+		gap: 0.1rem;
+		background-color: var(--text);
+	}
+
+	li {
+		padding: 0;
+		border: 0;
+		line-height: calc(var(--line-height) * 1.5);
+		background-color: var(--bg);
+
+		&:first-child {
+			flex-grow: 1;
+		}
+
+		&:nth-child(2),
+		&:hover {
+			background-color: var(--accent1);
+			color: var(--text);
+		}
+
+		&:nth-child(3):hover {
+			background-color: var(--accent2);
+		}
+
+		&:nth-child(4):hover {
+			background-color: var(--accent3);
+		}
+	}
+
+	a {
+		padding-inline: var(--space-sm);
+		font-weight: var(--font-weight-bold);
+	}
+
+	span {
+		display: none;
+		padding: 0;
+		/* same font as the rest of the nav link (replaces font: inherit) */
+		font-family: var(--font);
+		font-size: var(--space-shmd);
+		line-height: calc(var(--line-height) * 1.5);
+		font-weight: var(--font-weight);
+
+		@media (width > 700px) {
+			display: inline;
+		}
+	}
+}
+
+footer {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.1rem;
+	padding-block: 0.1rem;
+	background-color: var(--text);
+
+	a {
+		/*  /* each link starts 15rem wide https://typography-interaction-2627.github.io/topic/flexbox/#item-child-properties */
+		flex-basis: 15rem;
+		/* links stretch equally to fill the footer https://typography-interaction-2627.github.io/topic/flexbox/#item-child-properties */
+		flex-grow: 1;
+		padding: var(--space-md);
+		background-color: var(--bg);
+
+		&:hover {
+			background-color: var(--accent1);
+		}
+
+		&:nth-child(2):hover {
+			background-color: var(--accent2);
+		}
+
+		&:nth-child(3):hover {
+			background-color: var(--accent3);
+		}
+	}
+}
+
 
 
