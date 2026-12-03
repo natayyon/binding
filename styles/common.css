@@ -75,6 +75,7 @@ nav {
 
 		&:nth-child(2) {
 			flex-grow: 1;
+			/* targets the second child to take up remainder of space and the tutor also taught me what this meant ans help me impliment it into my code*/
 		}
 
 		&:nth-child(2),
