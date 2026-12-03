@@ -216,7 +216,7 @@ li{
 
 
 /* the fake blockquote, the big yellow boxes*/
-.blockquote, .blockquote2, .blockquote3{
+.blockquote{
 	display: flex;
 	/* stack top to bottom */
 	flex-direction: column;
@@ -236,22 +236,6 @@ li{
 	line-height: var(--space-sm);
 	margin:0;
 	margin-inline-end: calc(var(--space-shmd) * -2);
-}
-
-.blockquote2{
-	line-height:var(--space-md);
-	margin-inline-start:var(--spacing-md);
-	padding-block-start:var(--spacing-sm);
-}
-
-.blockquote3{
-	line-height:var(--space-md);
-	margin-inline-start:var(--spacing-xl);
-	padding-block-start: var(--space-lg);
-}
-
-.idk{
-	padding-block-end: var(--space-xl);
 }
 
 /* long streched callouts*/
@@ -498,7 +482,7 @@ footer {
 	background-color: var(--text);
 
 	a {
-		/*  /* each link starts 15rem wide https://typography-interaction-2627.github.io/topic/flexbox/#item-child-properties */
+		/* each link starts 15rem wide https://typography-interaction-2627.github.io/topic/flexbox/#item-child-properties */
 		flex-basis: 15rem;
 		/* links stretch equally to fill the footer https://typography-interaction-2627.github.io/topic/flexbox/#item-child-properties */
 		flex-grow: 1;
