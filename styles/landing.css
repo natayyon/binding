@@ -67,3 +67,18 @@ li {
 }
 
 	}
+
+
+.colophon {
+	padding-block: var(--space-xl);
+
+	h2 {
+		padding-block-end: var(--space-sm);
+	}
+
+@media (width > 800px) {
+	body {
+		padding-inline: var(--space-xl);
+	}
+}
+}
