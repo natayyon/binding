@@ -5,8 +5,13 @@
 	--accent1dark: color(display-p3 0 0 0 / 0.15);
 
 }
+
 /* the hover needs to be yellow */
 nav li:nth-child(3):hover,
 footer a:nth-child(2):hover{
 	background-color: color(display-p3 0.991 0.951 0.318);
+}
+
+footer a:nth-child(3):hover{
+	background-color: var(--accent2);
 }
