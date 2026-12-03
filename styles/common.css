@@ -20,9 +20,12 @@
 	/* font */
 	--font: "Archivo";
 	--font2: "Raleway";
-	--font-size: var(--space-md); /* this is  */
+	--font-size: var(--space-md); /* this is 2rem */
 	--font-size-lg: calc(var(--space-sm) * 2.5);
 	--font-weight: 400;
-	--font-weight-bold: calc(var(--font-weight) + 300);
-	--font-weight-black: calc(var(--font-weight) + 500);
+	--font-weight-bold: calc(var(--font-weight) + 300); /* this is would be 700 */
+	--font-weight-black: calc(var(--font-weight) + 500); /* this is 900 */
+	
+
 }
+
