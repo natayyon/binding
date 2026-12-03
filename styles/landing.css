@@ -36,6 +36,9 @@ h1 {
 	margin-block-end: var(--space-lg);
 }
 
+nav {
+	position: static;
+
 li {
 		border-block-start: 0.1rem solid var(--text);
 		background-color: var(--bg);
@@ -51,4 +54,16 @@ li {
 		&:nth-child(3):hover {
 			background-color: var(--accent3);
 		}
+
+
+		a {
+		display: block;
+		padding-block: var(--space-sm);
+		padding-inline: var(--space-sm);
+		font-size: var(--space-shmd);
+		white-space: normal;
+		color: var(--text);
+	}
+}
+
 	}
