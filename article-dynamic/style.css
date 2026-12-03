@@ -201,3 +201,6 @@ h1{
 	}
 }
 
+.rightalign{
+	line-height: calc(var(--space-sm) * 3);
+}

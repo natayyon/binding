@@ -364,7 +364,7 @@ li{
 .rightalign{
 	display:block;
 	text-align: right;
-	font-size: var(--space-lg);
+	font-size: var(--space-md);
 	padding-block-start: 0;
 	padding-block-end: var(--space-md);
 	font-size: clamp(var(--space-md), 5vw, var(--space-lg));
