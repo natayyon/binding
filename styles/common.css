@@ -94,12 +94,44 @@ hgroup {
 			line-height: var(--line-height-tight);
 		}
 	}
-
+/* this is for the repeated text */
 	h1::before,
 	h1::after,
 	h2::before,
 	h2::after {
 	font-weight: var(--font-weight);
 	color: var(--muted);
+	}
+}
+
+h3{
+	margin: 0;
+	margin-block: var(--space-xl) var(--space-md);
+	padding:0rem;
+	padding-block-start: var(--space-lg);
+	margin-block-end: var(--space-md);
+	font-family: var(--font);
+	font-size: var(--font-size);
+	font-weight: var(--font-weight-bold);
+	line-height: var(--line-height-tight);
+	letter-spacing: -0.01rem;
+	text-transform: lowercase;
+	color: var(--text);
+	/* tells the browser to cut off anything that sticks out https://typography-interaction-2627.github.io/topic/advanced-css/#text-overflow-webkit-line-clamp*/
+	overflow: hidden;
+
+	@media (width > 700px){
+		font-size: var(--font-size-lg);
+		/*  pulls the h3 out to the edges of the screen which is -21rem. there is probably a better way to do this!! */
+		margin-inline: calc((var(--margin) + var(--space-sm)) * -1);
+		padding-inline: var(--space-md);
+		font-size: clamp(var(--font-size), 3vw, 5.5rem);
+	}
+
+	/* thsi is the faded repeating text/texture */
+	&::before,
+	&::after{
+		font-weight: var(--font-weight);
+		color: var(--muted);
 	}
 }
