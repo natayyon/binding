@@ -106,11 +106,11 @@ hgroup h2::after {
 }
 
 h1::before{
-	content: " twenty seventeen by other means ronald mcdonald ollie dos and don’ts:";
+	content: " twenty seventeen by other means";
 }
 
 .subtitle::before{
-	content: " what mascots can teach us about branding by other means june twenty first twenty seventeen";
+	content: "  ronald mcdonald ollie dos and don’ts:";
 }
 
 .subtitle::after{
