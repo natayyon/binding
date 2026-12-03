@@ -133,15 +133,15 @@ h1{
 
 .knowncallout::before,
 .knowncallout::after{
-	content: " the clown’s performance relies on knowing how rather than knowing that. ";
+	content: " Customisation is the first step towards letting the identity reflect a certain sense of community, creating and emotional bond. ";
 	@media (width > 800px){
-		content: " the clown’s performance relies on knowing how rather than knowing that. the clown’s performance relies on knowing how rather than knowing that. the clown’s performance relies on knowing how rather than knowing that. ";
+		content: " Customisation is the first step towards letting the identity reflect a certain sense of community, creating and emotional bond. ";
 	}
 }
 
-.calloutgray{
+/* .calloutgray{
 	margin-inline: var(--space-md);
-}
+} */
 
 .facecallout::before,
 .facecallout::after{
@@ -269,4 +269,8 @@ h1{
 		}
 	}
 }
+
+
+
+Customisation is the first step towards letting the identity reflect a certain sense of community, creating and emotional bond.
 
