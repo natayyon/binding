@@ -12,4 +12,17 @@
 	--space-xxl:calc(var(--space-sm)*8);
 	--page-padding: clamp(var(--space-sm), 4vw, var(--space-md));
 	--margin: 20rem;
+
+		/* line height */
+	--line-height: calc(var(--space-sm) * 2);
+	--line-height-tight: 1.15;
+
+	/* font */
+	--font: "Archivo";
+	--font2: "Raleway";
+	--font-size: var(--space-md); /* this is  */
+	--font-size-lg: calc(var(--space-sm) * 2.5);
+	--font-weight: 400;
+	--font-weight-bold: calc(var(--font-weight) + 300);
+	--font-weight-black: calc(var(--font-weight) + 500);
 }
