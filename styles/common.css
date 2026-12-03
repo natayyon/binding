@@ -51,7 +51,18 @@ h1,h2,em{
 	font-family: var(--font);
 	letter-spacing: -0.01rem;
 	line-height: var(--line-height);
-	color:var(--accent1);
+	color:var(--text);
+	font-weight:var(--font-weight-bold);
 	/* width: fit-content; */
 	/* padding-block: var(--space-lg); */
+}
+
+h1,h2{
+	margin:0;
+	padding:0;
+	color:var(--text);
+}
+
+em{
+	padding-block: var(--space-lg);
 }
