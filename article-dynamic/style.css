@@ -140,12 +140,7 @@ h1{
 }
 
 .calloutgray{
-	margin-inline: var(--space-sm);
-
-}
-
-.ptextbigger{
---font-size-lg: calc(var(--space-sm) * 8);
+	margin-inline: var(--space-md);
 }
 
 .facecallout::before,
