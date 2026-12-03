@@ -37,6 +37,7 @@
 	--accent2: color(display-p3 0.558 0.907 0.977);
 	--accent3: color(display-p3 0.845 0.284 0.715);
 
+	--pposition: calc(var(--margin) - var(--space-lg) * 2);
 	background-color:color(display-p3 1 1 1);
 }
 
@@ -378,7 +379,7 @@ article{
 		flex-direction: row;
 		justify-content: space-between;
 		margin-inline-start: calc(var(--margin) * -1);
-		margin-inline-end: -14rem;
+		margin-inline-end: calc(var(--pposition) * -1);
 
 		.note{
 			inline-size: var(--margin);
@@ -397,7 +398,7 @@ article{
 .right{
 	@media (width > 700px){
 		margin-inline-start: auto;
-		margin-inline-end: -14rem;
+		margin-inline-end: calc(var(--pposition) * -1);
 	}
 }
 
