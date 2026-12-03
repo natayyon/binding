@@ -494,7 +494,7 @@ article{
 		margin-inline-end: calc(var(--pposition) * -1);
 	}
 }
-
+/* help for the tutor to make the div work */
 .culturesection{
 	 /* items stacked top to bottom */
 	display:flex;
