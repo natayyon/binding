@@ -21,6 +21,7 @@
 	--font: "Archivo";
 	--font2: "Raleway";
 	--font-size: var(--space-md); /* this is 2rem */
+	--font-sizep: 1.2rem;
 	--font-size-lg: calc(var(--space-sm) * 2.5);
 	--font-weight: 400;
 	--font-weight-bold: calc(var(--font-weight) + 300); /* this is would be 700 */
@@ -38,6 +39,8 @@
 
 	background-color:color(display-p3 1 1 1);
 }
+
+/* headings */
 
 body {
 	margin:0;
@@ -134,4 +137,26 @@ h3{
 		font-weight: var(--font-weight);
 		color: var(--muted);
 	}
+}
+
+.blackh3{
+	font-size:var(--space-lg);
+}
+
+/* getting into text */
+
+mark{
+	background-color:var(--accent1);
+	color:var(--text);
+	font-weight: var(--font-weight-bold);
+}
+
+p{
+	color: var(--text);
+	line-height: calc(var(--line-height) * 0.85);
+	background-color: var(--bg);
+	margin-block-end: var(--space-sm);
+	padding-block:0;
+	font-family: var(--font2);
+	font-size: var(--font-sizep);
 }
