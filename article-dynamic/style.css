@@ -221,3 +221,36 @@ h1{
 		}
 	}
 }
+
+.formula{
+	&::before{
+		content:" formula formula formula formula formula formula formula formula formula formula";
+		@media (width > 800px){
+			content: " formula formula formula formula formula formula formula formula formula formula ";
+		}
+	}
+
+	&::after{
+		content: "formula formula formula formula formula formula formula formula formula formula";
+		@media (width > 800px){
+			content: "formula formula formula formula formula formula formula formula formula formula formula formula formula formula formula ";
+		}
+	}
+}
+
+.customised{
+	&::before{
+		content:" customised customised customised customised customised customised customised customised customised";
+		@media (width > 800px){
+			content: "  customised customised customised customised customised customised customised customised customised";
+		}
+	}
+
+	&::after{
+		content: " customised customised customised customised customised customised customised customised customised";
+		@media (width > 800px){
+			content: " customised customised customised customised customised customised customised customised  ";
+		}
+	}
+}
+
