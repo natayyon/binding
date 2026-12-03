@@ -397,7 +397,7 @@ article{
 		margin-inline-end: -14rem;
 
 		.note{
-			inline-size: 25%;
+			inline-size: var(--margin);;
 		}
 	}
 }
