@@ -397,11 +397,40 @@ article{
 		margin-inline-end: -14rem;
 
 		.note{
-			inline-size: var(--margin);;
+			inline-size: var(--margin);
 		}
 	}
 }
 
+
+.highlight,
+.right{
+	@media (width > 700px){
+		inline-size: clamp(20rem, 50vw, 40rem);
+	}
+}
+
+.right{
+	@media (width > 700px){
+		margin-inline-start: auto;
+		margin-inline-end: -14rem;
+	}
+}
+
+.culturesection{
+	 /* items stacked top to bottom */
+	display:flex;
+	flex-direction: column;
+	/* 1rem of space between each item */
+	gap: var(--space-sm);
+	margin-block: var(--space-lg);
+
+	@media (width > 700px){
+	/* just the width */
+		inline-size: 40rem;
+		margin-inline-start: calc(var(--margin) * -1);
+	}
+}
 
 
 
