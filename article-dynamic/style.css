@@ -204,3 +204,20 @@ h1{
 .rightalign{
 	line-height: calc(var(--space-sm) * 3);
 }
+
+.quoteimage{
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-sm);
+
+	@media (width > 800px){
+		flex-direction: row;
+		justify-content: space-between;
+
+		img{
+			inline-size: calc(var(--margin) * 2);
+			/* https://typography-interaction-2627.github.io/topic/flexbox/#item-child-properties tells the image to sit at the top of the row and keep its own height.*/
+			align-self: start;
+		}
+	}
+}
