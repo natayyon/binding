@@ -49,7 +49,7 @@ body {
 	overflow-x: clip; /* this stops the sideways scrolling from the pulled out h3s since the content extends beyond the screen */
 }
 
-/* when someone moves through your page with the tab key instead of a mouse */
+/* when someone moves through your page with the tab key instead of a mouse yay accessibility!! */
 a:focus-visible{
 	outline: .3rem solid var(--text);
 }
