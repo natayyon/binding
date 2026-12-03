@@ -93,3 +93,39 @@ h1::before{
 		}
 	}
 }
+
+/* there are the callouts */
+
+
+.bondingcallout::before,
+.bondingcallout::after{
+	content: " branding is about bonding consumers to companies. ";
+	@media (width > 800px){
+		content: " branding is about bonding consumers to companies. branding is about bonding consumers to companies. branding is about bonding consumers to companies. ";
+	}
+}
+
+.devaluecallout::before,
+.devaluecallout::after{
+	content: " the real impact to design was the devaluation of the mark itself, ";
+	@media (width > 800px){
+		content: " the real impact to design was the devaluation of the mark itself, the real impact to design was the devaluation of the mark itself, the real impact to design was the devaluation of the mark itself, ";
+	}
+}
+
+.corporatecallout::before,
+.corporatecallout::after{
+	content: " corporate identity became, well, corporate: ";
+	@media (width > 800px){
+		content: " corporate identity became, well, corporate: corporate identity became, well, corporate: corporate identity became, well, corporate: ";
+	}
+}
+
+.dynamiccallout::before,
+.dynamiccallout::after{
+	content: " the age of dynamic identity was born. ";
+	@media (width > 800px){
+		content: " the age of dynamic identity was born. the age of dynamic identity was born. the age of dynamic identity was born. ";
+	}
+}
+
