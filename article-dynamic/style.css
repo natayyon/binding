@@ -22,15 +22,14 @@ h1{
 	content: "Paul Davis Twenty Fifteen Dynamic Identities Paul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic Identities";}
 
 	&::after{
-		content: "Paul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic Identities";}
+		content: "Paul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic Identities";
 
 		@media (width > 800px){
 			content: " Paul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic IdentitiesPaul Davis Twenty Fifteen Dynamic Identities";
 		}
 	}
-
-
-/* ---------- h3s ---------- */
+}
+/* h3*/
 
 .lifeh3{
 	&::before{
@@ -44,70 +43,6 @@ h1{
 		content: " for the rest of your life for the rest of your life for the rest of your life ";
 		@media (width > 800px){
 			content: " for the rest of your life for the rest of your lifefor the rest of your life for the rest of your life for the rest of your life for the rest of your life";
-		}
-	}
-}
-
-.snoopyh3{
-	&::before{
-		content:" there is only one snoopy there is only one snoopy there is only one snoopy ";
-		@media (width > 800px){
-			content: " there is only one snoopy there is only one snoopy there is only one snoopy fthere is only one snoopy there is only one snoopy there is only one snoopy ";
-		}
-	}
-
-	&::after{
-		content: " there is only one snoopy there is only one snoopy there is only one snoopy ";
-		@media (width > 800px){
-			content: " there is only one snoopy there is only one snoopy there is only one snoopy fthere is only one snoopy there is only one snoopy there is only one snoopy ";
-		}
-	}
-}
-
-.cornersh3{
-	&::before{
-		content:" We Don’t Cut Corners When it Comes to Quality We Don’t Cut Corners When it Comes to Quality ";
-		@media (width > 800px){
-			content: " We Don’t Cut Corners When it Comes to Quality We Don’t Cut Corners When it Comes to Quality ";
-		}
-	}
-
-	&::after{
-		content: " We Don’t Cut Corners When it Comes to Quality We Don’t Cut Corners When it Comes to Quality ";
-		@media (width > 800px){
-			content: " We Don’t Cut Corners When it Comes to Quality We Don’t Cut Corners When it Comes to Quality ";
-		}
-	}
-}
-
-.sampleh3{
-	&::before{
-		content:" Sample Applications Sample Applications Sample Applications Sample Applications ";
-		@media (width > 800px){
-			content: " Sample Applications Sample Applications Sample Applications Sample Applications ";
-		}
-	}
-
-	&::after{
-		content: " Sample Applications Sample Applications Sample Applications Sample Applications ";
-		@media (width > 800px){
-			content: " Sample Applications Sample Applications Sample Applications Sample Applications ";
-		}
-	}
-}
-
-.lovinh3{
-	&::before{
-		content:" I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It ";
-		@media (width > 800px){
-			content: " I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It ";
-		}
-	}
-
-	&::after{
-		content: " I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It ";
-		@media (width > 800px){
-			content: " I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It I'm Lovin’ It ";
 		}
 	}
 }
@@ -138,10 +73,6 @@ h1{
 		content: " Customisation is the first step towards letting the identity reflect a certain sense of community, creating and emotional bond. ";
 	}
 }
-
-/* .calloutgray{
-	margin-inline: var(--space-md);
-} */
 
 .facecallout::before,
 .facecallout::after{
@@ -269,8 +200,3 @@ h1{
 		}
 	}
 }
-
-
-
-Customisation is the first step towards letting the identity reflect a certain sense of community, creating and emotional bond.
-
