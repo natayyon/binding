@@ -45,3 +45,13 @@ body {
 	overflow-x: clip; /* this stops the sideways scrolling from the pulled out h3s since the content extends beyond the screen */
 }
 
+h1,h2,em{
+	font-size:var(--font-size);
+	text-transform:lowercase;
+	font-family: var(--font);
+	letter-spacing: -0.01rem;
+	line-height: var(--line-height);
+	color:var(--accent);
+	/* width: fit-content; */
+	/* padding-block: var(--space-lg); */
+}
