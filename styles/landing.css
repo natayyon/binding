@@ -1,4 +1,11 @@
+body {
+	padding-inline: var(--page-padding);
+}
 
+hgroup {
+	padding-inline: 0;
+	background-color: var(--bg);
+}
 .author::before {
 	content: "Natay Yonatan Twenty twenty six the brand has a face Natay Yonatan Twenty twenty six the brand has a face ";
 
@@ -10,3 +17,4 @@
 .date::before {
 	content: " Natay Yonatan Twenty twenty six the brand has a face Natay Yonatan Twenty twenty six the brand has a ";
 }
+
