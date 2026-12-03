@@ -25,7 +25,9 @@
 	--font-weight: 400;
 	--font-weight-bold: calc(var(--font-weight) + 300); /* this is would be 700 */
 	--font-weight-black: calc(var(--font-weight) + 500); /* this is 900 */
-	
+
+	--text: color(display-p3 0 0 0);
+	--textsoft: color(display-p3 0.067 0.067 0.067);
 
 }
 
