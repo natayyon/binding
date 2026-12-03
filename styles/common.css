@@ -59,6 +59,7 @@ nav {
 		display: flex;
 		gap: 0.1rem;
 		background-color: var(--text);
+
 	}
 
 	li {
@@ -101,7 +102,7 @@ nav {
 		line-height: calc(var(--line-height) * 1.5);
 		font-weight: var(--font-weight);
 
-		@media (width > 700px) {
+		@media (width > 800px) {
 			display: inline;
 		}
 	}
@@ -134,7 +135,7 @@ em{
 
 hgroup {
 	background-color: var(--accent1);
-	padding: var(--space-xxl);
+	padding: var(--space-xl);
 	padding-block-start: var(--space-xl);
 	padding-block-end: var(--space-xl);
 	min-block-size: 66vh;
@@ -143,7 +144,7 @@ hgroup {
 	max-height: 80vh;
 	overflow: hidden;
 
-	@media (width > 700px){
+	@media (width > 800px){
 		font-size: clamp(var(--font-size), 3vw, var(--font-size-lg));
 		line-height: var(--line-height-tight);
 		height: 70vh;
@@ -156,7 +157,7 @@ hgroup {
 
 		line-height: calc(var(--line-height-tight) - 0.05);
 
-		@media (width > 700px){
+		@media (width > 800px){
 			font-size: clamp(var(--font-size), 3vw, var(--font-size-lg));
 			line-height: var(--line-height-tight);
 		}
@@ -187,7 +188,7 @@ h3{
 	/* tells the browser to cut off anything that sticks out https://typography-interaction-2627.github.io/topic/advanced-css/#text-overflow-webkit-line-clamp*/
 	overflow: hidden;
 
-	@media (width > 700px){
+	@media (width > 800px){
 		font-size: var(--font-size-lg);
 		/*  pulls the h3 out to the edges of the screen which is -21rem. there is probably a better way to do this!! */
 		margin-inline: calc((var(--margin) + var(--space-sm)) * -1);
@@ -302,7 +303,7 @@ li{
 	margin-inline-end:0;
 
 	/* helps it break better and maintains space */
-	@media (width > 700px){
+	@media (width > 800px){
 		margin-inline-end: calc(var(--space-shmd) * -2);
 	}
 }
@@ -321,7 +322,7 @@ li{
 	background-color: var(--color-accen);
 	margin-block: var(--space-xl);
 
-	@media (width > 700px){
+	@media (width > 800px){
 		/* pulls it out to the edges of the screen -20rem */
 		margin-inline: calc(var(--margin) * -1);
 		padding-inline: var(--space-md);
@@ -431,7 +432,7 @@ section{
 article{
 	padding-inline: var(--space-sm);
 
-	@media (width > 700px){
+	@media (width > 800px){
 		margin: var(--margin);
 		margin-block: var(--space-xl);
 		padding-inline: 0;
@@ -443,7 +444,7 @@ article{
 	flex-direction: column;
 	padding-block: var(--space-lg);
 
-	@media (width > 700px){
+	@media (width > 800px){
 		flex-direction: row;
 		justify-content: space-between;
 		margin-inline-start: calc(var(--margin) * -1);
@@ -458,13 +459,13 @@ article{
 
 .highlight,
 .right{
-	@media (width > 700px){
+	@media (width > 800px){
 		inline-size: clamp(20rem, 50vw, 40rem);
 	}
 }
 
 .right{
-	@media (width > 700px){
+	@media (width > 800px){
 		margin-inline-start: auto;
 		margin-inline-end: calc(var(--pposition) * -1);
 	}
@@ -478,7 +479,7 @@ article{
 	gap: var(--space-sm);
 	margin-block: var(--space-lg);
 
-	@media (width > 700px){
+	@media (width > 800px){
 	/* just the width */
 		inline-size: 40rem;
 		margin-inline-start: calc(var(--margin) * -1);
