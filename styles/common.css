@@ -236,7 +236,7 @@ li{
 	letter-spacing: -0.01rem;
 	line-height: var(--space-sm);
 	margin:0;
-	margin-inline-end: calc(var(--space-shmd) * -2);
+	margin-inline-end: calc(var(--space-shmd) * -1);
 }
 
 /* long streched callouts*/
