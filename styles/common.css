@@ -213,3 +213,43 @@ li{
 		background-color:var(--text);
 	}
 }
+
+
+/* the fake blockquote, the big yellow boxes*/
+.blockquote, .blockquote2, .blockquote3{
+	display: flex;
+	/* stack top to bottom */
+	flex-direction: column;
+	/* quote at top*/
+	justify-content: space-between;
+/* yellow quote box is at least 20% of the screen's height */
+	min-block-size: 20vh;
+	background-color: var(--accent1);
+	font-family: var(--font);
+	font-size: var(--font-size);
+	color: var(--text);
+	text-transform: lowercase;
+	padding-block: var(--space-lg);
+	padding-inline-start: var(--space-shmd);
+	padding-inline-end: var(--space-shmd);
+	letter-spacing: -0.01rem;
+	line-height: var(--space-sm);
+	margin:0;
+}
+
+.blockquote2{
+	line-height:var(--space-md);
+	margin-inline-start:var(--spacing-md);
+	padding-block-start:var(--spacing-sm);
+}
+
+.blockquote3{
+	line-height:var(--space-md);
+	margin-inline-start:var(--spacing-xl);
+	padding-block-start: var(--space-lg);
+}
+
+.idk{
+	padding-block-end: var(--space-xl);
+}
+
