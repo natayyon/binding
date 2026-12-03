@@ -519,7 +519,7 @@ footer {
 	a {
 		/* each link starts 15rem wide https://typography-interaction-2627.github.io/topic/flexbox/#item-child-properties */
 		flex-basis: 15rem;
-		/* links stretch equally to fill the footer https://typography-interaction-2627.github.io/topic/flexbox/#item-child-properties */
+		/* links stretch equally to fill the footer once the links are placed on a row, any leftover space on that row gets split https://typography-interaction-2627.github.io/topic/flexbox/#item-child-properties */
 		flex-grow: 1;
 		padding: var(--space-md);
 		background-color: var(--bg);
