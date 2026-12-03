@@ -44,3 +44,52 @@ h1::before{
 		}
 	}
 }
+
+/* this is for all the h3 in makeovers */
+.logosh3{
+	&::before{
+		content:" from logos to brands from logos to brands from logos to brands ";
+		@media (width > 800px){
+			content: " from logos to brands from logos to brands from logos to brands from logos to brands from logos to brands from logos to brands ";
+		}
+	}
+
+	&::after{
+		content: " from logos to brands from logos to brands from logos to brands ";
+		@media (width > 800px){
+			content: " from logos to brands from logos to brands from logos to brands from logos to brands from logos to brands from logos to brands ";
+		}
+	}
+}
+
+.changeh3{
+	&::before{
+		content:" the problem with constant change the problem with constant change ";
+		@media (width > 800px){
+			content: " the problem with constant change the problem with constant change the problem with constant change the problem with constant change ";
+		}
+	}
+
+	&::after{
+		content: " the problem with constant change the problem with constant change ";
+		@media (width > 800px){
+			content: " the problem with constant change the problem with constant change the problem with constant change the problem with constant change ";
+		}
+	}
+}
+
+.dynamich3{
+	&::before{
+		content:" the age of dynamic identity the age of dynamic identity the age of dynamic identity ";
+		@media (width > 800px){
+			content: " the age of dynamic identity the age of dynamic identity the age of dynamic identity the age of dynamic identity ";
+		}
+	}
+
+	&::after{
+		content: " the age of dynamic identity the age of dynamic identity the age of dynamic identity ";
+		@media (width > 800px){
+			content: " the age of dynamic identity the age of dynamic identity the age of dynamic identity the age of dynamic identity ";
+		}
+	}
+}
