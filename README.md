@@ -32,6 +32,4 @@ Each reading has its own visual treatment. Repeated phrases become patterns, hea
 
 I built the site with HTML and CSS. CSS pseudo-elements create many of the repeated words, while the HTML remains readable underneath the visual effects. The type sizes, spacing, layouts, and overflow respond to different screen sizes, allowing the identity to shift while keeping the overall system recognizable.
 
-## Credits
-
 Designed and coded by **Natay Yonatan** for Typography & Interaction, 2026–2027.
