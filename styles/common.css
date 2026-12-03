@@ -276,4 +276,24 @@ li{
 	}
 }
 
+.bigcalloutquote{
+	font-size: var(--font-size);
+	font-weight: var(--font-weight-black);
+	text-transform: lowercase;
+	padding-block-start: var(--space-xl);
+	font-family: var(--font);
+	text-transform: lowercase;
+	letter-spacing: -0.01rem;
+	line-height: var(--line-height);
+	color: var(--text);
+	background-color: var(--accent1);
+}
 
+.rightalign{
+	display:block;
+	text-align: right;
+	font-size: var(--space-lg);
+	padding-block-start: 0;
+	padding-block-end: var(--space-md);
+	font-size: clamp(var(--space-md), 5vw, var(--space-lg));
+}
