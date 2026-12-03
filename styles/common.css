@@ -445,7 +445,7 @@ blockquote{
 	padding-inline: 0;
 	padding-inline-start: var(--space-md);
 }
-
+/* I can't remember exaclty where this was but I had an issue with spacing for mobile and claude helped me take a step back and look at some of my sections and it was too big for mobile https://claude.ai/share/492670ce-d047-4c92-9af0-10b41da8d24e  */
 section{
 	margin-block: var(--space-sm);
 	margin-inline: 0;

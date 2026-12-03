@@ -6,6 +6,8 @@
 	}
 }
 
+/* clade helped me visualize the element I needed to use in order to make this semantically correct https://claude.ai/share/7726c063-54d9-48f9-8637-6961ef55fc69 */
+
 .date::before{
 	content: " what mascots can teach us about branding";
 }
